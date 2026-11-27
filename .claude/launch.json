@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dich-phim",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "$env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User'); Set-Location dich-phim; .\\venv\\Scripts\\python.exe -m streamlit run app.py --server.port 8501 --server.headless true"],
+      "port": 8501
+    },
+    {
+      "name": "dich-phim-test",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "$env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User'); Set-Location dich-phim; .\\venv\\Scripts\\python.exe -m streamlit run app.py --server.port 8510 --server.headless true"],
+      "port": 8510
+    }
+  ]
+}

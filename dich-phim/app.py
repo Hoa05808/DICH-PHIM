@@ -1,5 +1,6 @@
 import json
 import os
+os.environ.setdefault("CT2_USE_MKL", "0")  # tranh loi "mkl_malloc: failed to allocate memory" (xem pipeline/asr.py)
 import re
 import shutil
 from pathlib import Path
@@ -8,7 +9,7 @@ import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
 
-from pipeline import asr, asr_api, audio, dub, speakers, subtitle, translate
+from pipeline import asr, asr_api, audio, casting, dub, review, speakers, subtitle, translate
 
 load_dotenv()
 st.set_page_config(page_title="Dịch phim AI", page_icon="🎬", layout="wide")
@@ -88,6 +89,15 @@ with st.sidebar:
     st.divider()
     glossary = st.text_area("Bảng thuật ngữ / tên nhân vật", key="glossary",
                             placeholder="李明 = Lý Minh\n小红 = Tiểu Hồng", height=120)
+    st.divider()
+    two_voices = st.toggle("🎭 Chỉ dùng 1 giọng nam + 1 giọng nữ", value=True, key="two_voices",
+                           help="Bật: mọi câu của vai nam đọc cùng 1 giọng nam, mọi câu vai nữ cùng 1 giọng nữ "
+                                "(hợp với phim 2 vai chính). Tắt: mỗi nhân vật một giọng riêng (vẫn đúng giới tính).")
+    auto_start = st.toggle("🤖 Tự chạy ngay khi chọn video", value=True, key="auto_start",
+                           help="Chọn video xong là 5 agent tự chạy nối tiếp nhau, không cần bấm gì. "
+                                "Trong lúc chạy đừng bấm/đổi ô nào trên trang (sẽ làm dừng giữa chừng).")
+    max_rounds = st.slider("Số lần kiểm duyệt - sửa tối đa", 1, 5, 3, key="max_rounds",
+                           help="Agent 5 chưa duyệt thì quay lại bước bị lỗi để sửa, tối đa số lần này.")
 
 st.title("🎬 Hệ thống dịch phim AI")
 if "flash" in st.session_state:
@@ -113,10 +123,25 @@ def clean_project(d: Path, delete_source: bool):
             f.unlink(missing_ok=True)
 
 
+def new_episode():
+    """Nut 'Lam tap moi': bo chon video hien tai, GIU NGUYEN moi ket qua da lam (khong xoa gi)."""
+    cur = st.session_state.get("cur_project")
+    if cur:  # nho ten bo phim cua tap vua lam -> tap sau dung chung ho so giong (giu nguyen nhan vat)
+        st.session_state["last_series"] = st.session_state.get(f"series_{Path(cur['pdir']).name}") or ""
+    st.session_state["src_path"] = ""
+    st.session_state["up_n"] = st.session_state.get("up_n", 0) + 1  # doi key -> o tai len trong lai
+    st.session_state.pop("cur_project", None)
+    bump()
+    flash("Sẵn sàng làm tập mới: tải video lên hoặc dán đường dẫn. Kết quả các tập trước vẫn được giữ nguyên.")
+
+
+UP_KEY = f"src_up_{st.session_state.get('up_n', 0)}"
+
+
 def on_source_change(key: str, mode: str):
     """Chi chay khi NGUOI DUNG xoa file tai len / xoa duong dan."""
     val = st.session_state.get(key)
-    empty = val is None if key == "src_up" else not (val or "").strip()
+    empty = val is None if mode == "upload" else not (val or "").strip()
     cur = st.session_state.get("cur_project")
     if empty and cur and cur["mode"] == mode:
         d = Path(cur["pdir"])
@@ -128,7 +153,7 @@ def on_source_change(key: str, mode: str):
 
 
 up = st.file_uploader("Tải video lên", type=["mp4", "mkv", "avi", "mov", "webm", "mp3", "wav"],
-                      key="src_up", on_change=on_source_change, args=("src_up", "upload"))
+                      key=UP_KEY, on_change=on_source_change, args=(UP_KEY, "upload"))
 path_in = st.text_input("Hoặc dán đường dẫn file trên máy (khuyên dùng với phim lớn)",
                         placeholder=r"D:\Phim\phim1.mp4",
                         key="src_path", on_change=on_source_change, args=("src_path", "path"))
@@ -157,6 +182,8 @@ if not video:
 
 st.session_state["cur_project"] = {"pdir": str(pdir), "mode": "upload" if up else "path",
                                    "own_source": bool(up) and video.parent == pdir}
+st.button("🆕 Làm tập mới", key="btn_new_top", on_click=new_episode,
+          help="Bỏ chọn video này để làm tập khác. Không xoá gì: kết quả tập này vẫn giữ, mở lại là có.")
 
 seg_file = pdir / "segments.json"
 meta_file = pdir / "meta.json"
@@ -203,7 +230,7 @@ def ensure_gender(ss):
     save(ss)
 
 
-def step_asr(cb):
+def step_asr(cb, whisper=None):
     if not has_audio:
         raise RuntimeError("File này không có âm thanh nên không nhận dạng được.")
     if use_demucs:
@@ -214,7 +241,7 @@ def step_asr(cb):
         cb(0.0, "Đang tách âm thanh...")
         audio.extract_audio(video, wav16)
     if asr_mode == "local":
-        new, detected = asr.transcribe(wav16, src_code, whisper_choice, duration, cb)
+        new, detected = asr.transcribe(wav16, src_code, whisper or whisper_choice, duration, cb)
     else:
         new, detected = asr_api.transcribe(wav16, src_code, asr_mode, asr_key, duration, cb)
     if not new:
@@ -223,6 +250,7 @@ def step_asr(cb):
     save(new)
     meta.clear()
     meta["lang"] = detected
+    meta["whisper"] = whisper or whisper_choice
     save_meta()
     return new, detected
 
@@ -232,10 +260,58 @@ def need_key():
         raise RuntimeError("Chưa có Claude API key (nhập ở thanh bên hoặc trong file .env).")
 
 
+def default_series(name: str) -> str:
+    """'Hôn_nhân_T3' / 'Phim tập 12' / 'abc_P2' -> ten bo phim (bo so tap / phan)."""
+    s = name
+    while True:  # bo lan luot tu cuoi: "_T1_P2" -> "_T1" -> ""
+        t = re.sub(r"[_\s-]*(T|Tập|Tap|EP|E|P|Phần|Part)\s*\d+\s*$", "", s, flags=re.I)
+        if t == s:
+            break
+        s = t
+    return re.sub(r"[_\s-]+$", "", s).replace("_", " ").strip() or name
+
+
+def series_file():
+    return WORK / "_series" / f"{safe(series_name or pdir.name)}.json"
+
+
+def known_names():
+    """Ten nhan vat da co ho so giong (cac tap truoc) -> giu ten nhat quan giua cac tap."""
+    try:
+        d = json.loads(series_file().read_text(encoding="utf-8"))
+        return {k: v.get("gender", "") for k, v in d.items()}
+    except Exception:
+        return {}
+
+
+def ensure_bible(ss, cb):
+    """Agent 2 doc ca tap truoc: nhan vat, xung ho, thuat ngu, sua chu nhan dang sai."""
+    if not meta.get("bible"):
+        meta["bible"] = translate.build_bible(ss, src_code or meta.get("lang"), glossary, api_key, model, cb,
+                                              known=known_names())
+        save(ss)
+        save_meta()
+    return meta["bible"]
+
+
 def step_translate(ss, cb, redo=False):
     need_key()
+    if meta.get("trans_ver") != translate.TRANS_VERSION:
+        redo = True  # ban dich theo cach cu (khong co boi canh) -> dich lai
+    bible = ensure_bible(ss, cb)
+    if redo or not all(s.get("speaker_ok") for s in ss):
+        ensure_gender(ss)  # do cao do giong tung cau (mien phi) + tao audio16k.wav
+        # phan vai: nhom giong + ho so giong bo phim + noi dung + khung hinh.
+        # Can suy luan nhieu nhung tra ve rat it chu -> dung Sonnet tru khi da chon Opus
+        rep = casting.cast_speakers(ss, wav16, video if has_video and cast_frames else None, bible, api_key,
+                                    model if "opus" in model else "claude-sonnet-5-5",
+                                    profile_path=series_file(), cb=cb, log=st.write)
+        meta["cast"] = rep
+        save(ss)
     translate.translate_segments(ss, src_code or meta.get("lang"), glossary, api_key, model, cb=cb,
-                                 on_batch=save, only_missing=not redo)
+                                 on_batch=save, only_missing=not redo, bible=bible)
+    meta["trans_ver"] = translate.TRANS_VERSION
+    save_meta()
     return ss
 
 
@@ -246,25 +322,78 @@ def step_speakers(ss, cb):
                                  on_batch=save, speakers_only=True)
 
 
+def text_hash(ss):
+    import hashlib
+    raw = json.dumps([(s["start"], s["end"], (s.get("vi") or "").strip()) for s in ss], ensure_ascii=False)
+    return hashlib.md5(raw.encode("utf-8")).hexdigest()
+
+
+def sub_fresh(ss):
+    """Video phu de (Agent 3) da khop voi ban dich hien tai."""
+    return out_sub.exists() and meta.get("sub_hash") == text_hash(ss)
+
+
 def step_burn(ss):
+    """Agent 3: ghep phu de tieng Viet vao video goc (file phu de chi dung noi bo)."""
     srt = subtitle.write_srt(ss, pdir / "vi.srt")
     if not has_video:
         return None
-    return subtitle.burn_in(video, srt, out_sub)
+    out = subtitle.burn_in(video, srt, out_sub)
+    meta["sub_hash"] = text_hash(ss)
+    save_meta()
+    return out
+
+
+def series_voices_file():
+    return series_file().with_suffix(".voices.json")
 
 
 def voice_map(ss):
-    return speakers.assign_voices(ss, meta.get("voices"))
+    """Giong da chon cho tung nhan vat: uu tien chon tay o tap nay > giong da dung o cac tap truoc."""
+    try:
+        prev = json.loads(series_voices_file().read_text(encoding="utf-8"))
+    except Exception:
+        prev = {}
+    saved = {**{k: {"voice": v} for k, v in prev.items()}, **(meta.get("voices") or {})}
+    return speakers.assign_voices(ss, saved, merge=two_voices)
+
+
+def remember_voices(ss):
+    """Luu giong cua tung nhan vat cho ca bo phim -> tap sau moi vai van giu dung giong."""
+    try:
+        prev = json.loads(series_voices_file().read_text(encoding="utf-8"))
+    except Exception:
+        prev = {}
+    for k, v in voice_map(ss).items():
+        if not k.startswith("Người khác") and "chưa rõ" not in k:
+            prev[k] = v["voice"]
+    series_voices_file().parent.mkdir(parents=True, exist_ok=True)
+    series_voices_file().write_text(json.dumps(prev, ensure_ascii=False), encoding="utf-8")
+
+
+def voice_fn(ss, by_char):
+    return speakers.voice_for(ss, voice_map(ss), default_voice) if by_char else default_voice
+
+
+def drop_tts_cache(ss, lines, by_char):
+    """Xoa file giong doc da luu cua cac cau loi (bi cam) -> Agent 4 doc lai cau do."""
+    v = voice_fn(ss, by_char)
+    for i in lines:
+        text = (ss[i].get("vi") or "").strip()
+        name = dub._as_voice(v(i) if callable(v) else v)[0]
+        stem = (pdir / "tts_cache" / dub._cache_name(name, text)).with_suffix("")
+        for ext in (".wav", ".mp3"):
+            stem.with_suffix(ext).unlink(missing_ok=True)
 
 
 def step_dub(ss, cb, use_bg, with_sub=True, auto_shorten=False, by_char=True):
+    """Agent 4: tao giong doc roi tron vao video DA CO PHU DE cua Agent 3 (khong ma hoa hinh lai)."""
     if by_char:
         ensure_gender(ss)
 
     def build():
-        v = speakers.voice_for(ss, voice_map(ss), default_voice) if by_char else default_voice
-        return dub.build_dub(ss, v, pdir / "dub.wav", duration, max_speed=max_speed, cb=cb,
-                             cache_dir=pdir / "tts_cache")
+        return dub.build_dub(ss, voice_fn(ss, by_char), pdir / "dub.wav", duration, max_speed=max_speed,
+                             cb=cb, cache_dir=pdir / "tts_cache")
 
     wav, rep = build()
     if auto_shorten and rep["trimmed"] and api_key:
@@ -272,7 +401,8 @@ def step_dub(ss, cb, use_bg, with_sub=True, auto_shorten=False, by_char=True):
         cb(0.75, f"Đang nhờ Claude rút gọn {n} dòng quá dài...")
         try:
             translate.translate_segments(ss, src_code or meta.get("lang"), glossary, api_key, model,
-                                         on_batch=save, shorten=[k - 1 for k in rep["trimmed"]])
+                                         on_batch=save, shorten=[k - 1 for k in rep["trimmed"]],
+                                         bible=meta.get("bible"))
             bump()
             cb(0.8, "Tạo lại giọng cho các dòng đã rút gọn...")
             wav, rep = build()  # nho cache, chi doc lai cac dong vua sua
@@ -280,15 +410,17 @@ def step_dub(ss, cb, use_bg, with_sub=True, auto_shorten=False, by_char=True):
         except Exception as e:  # rut gon loi (vd. key sai) -> van xuat ban long tieng hien co
             rep["shorten_error"] = str(e)
     meta["trimmed"] = rep["trimmed"]
+    meta["dub_rep"] = rep
     save_meta()
-    cb(0.9, "Đang trộn vào video...")
-    dub.mix_into_video(video, wav, out_dub, orig_vol, background=bg_file if use_bg else None,
-                       has_video=has_video, has_audio=has_audio)
-    if with_sub and has_video:
-        cb(0.93, "Đang ghép phụ đề tiếng Việt vào bản lồng tiếng...")
-        subtitle.burn_in(out_dub, subtitle.write_srt(ss, pdir / "vi.srt"), out_dub_sub)
-    else:
-        out_dub_sub.unlink(missing_ok=True)  # tranh hien ban phu de cu khong khop
+    burn = with_sub and has_video
+    if burn and not sub_fresh(ss):  # co cau vua rut gon -> nho Agent 3 ghep lai phu de cho khop
+        cb(0.85, "Ghép lại phụ đề cho khớp các câu vừa sửa...")
+        step_burn(ss)
+    cb(0.9, "Đang trộn giọng lồng tiếng vào video...")
+    target = out_dub_sub if burn else out_dub
+    dub.mix_into_video(out_sub if burn else video, wav, target, orig_vol,
+                       background=bg_file if use_bg else None, has_video=has_video, has_audio=has_audio)
+    (out_dub if burn else out_dub_sub).unlink(missing_ok=True)  # tranh hien ban cu khong khop
     cb(1.0, "Hoàn tất")
     return rep
 
@@ -341,7 +473,6 @@ def save_box(res: Path, default_name: str, kp: str):
     """Nut luu video: mo cua so chon noi luu + dat ten, kem tai qua trinh duyet."""
     with st.container(border=True):
         st.markdown("**💾 Lưu video**")
-        with_srt = st.checkbox("Lưu kèm file phụ đề .srt cùng tên", value=False, key=f"{kp}_srt")
         c1, c2 = st.columns(2)
         if c1.button("💾 Lưu video... (chọn thư mục & đặt tên)", type="primary", key=f"{kp}_save",
                      width="stretch", help="Mở cửa sổ Lưu của Windows (có thể nằm sau trình duyệt, xem thanh tác vụ)."):
@@ -357,8 +488,6 @@ def save_box(res: Path, default_name: str, kp: str):
                     target.parent.mkdir(parents=True, exist_ok=True)
                     with st.spinner("Đang sao chép video..."):
                         shutil.copy2(res, target)
-                        if with_srt and (pdir / "vi.srt").exists():
-                            shutil.copy2(pdir / "vi.srt", target.with_suffix(".srt"))
                     st.success(f"Đã lưu: {target}")
                 except Exception as e:
                     st.error(f"Không lưu được: {e}")
@@ -369,77 +498,283 @@ def save_box(res: Path, default_name: str, kp: str):
                                               "'Hỏi nơi lưu tệp' trong cài đặt trình duyệt.")
 
 
-# ---------------- Chạy tự động 1 → 4 ----------------
+# ---------------- Điều phối 5 agent (tự động hoàn toàn) ----------------
+AGENTS = {1: "🎧 Agent 1 · Nhận dạng giọng nói", 2: "🌐 Agent 2 · Dịch sang tiếng Việt",
+          3: "💬 Agent 3 · Ghép phụ đề vào video", 4: "🎙️ Agent 4 · Lồng tiếng",
+          5: "🔍 Agent 5 · Kiểm duyệt"}
+UPGRADE = {"base": "small", "small": "medium", "medium": "large-v3"}
+
+
+class Stop(Exception):
+    pass
+
+
+def agent(n, fn, suffix=""):
+    """Chay 1 agent trong khung trang thai. Loi -> dung ca day chuyen."""
+    name = AGENTS[n] + suffix
+    with st.status(name, expanded=True) as stt:
+        try:
+            msg = fn() or "xong"
+        except Exception as e:
+            stt.update(label=f"{name} · ❌ {e}", state="error", expanded=True)
+            raise Stop(str(e)) from e
+        warn = msg.startswith("⚠️")
+        stt.update(label=f"{name} · {'' if warn else '✅ '}{msg}", state="error" if warn else "complete",
+                   expanded=warn)
+    return msg
+
+
+def final_target(o):
+    return out_dub_sub if o["burn"] else out_dub
+
+
+def dub_key(ss, o):
+    """Dau van tay cua ban long tieng: doi cau dich / giong / cai dat -> phai long lai."""
+    import hashlib
+    if o["char"]:
+        ensure_gender(ss)
+    v = voice_fn(ss, o["char"])
+    voices = [list(v(i)) if callable(v) else v for i in range(len(ss))]
+    raw = json.dumps([text_hash(ss), voices, orig_vol, max_speed, o], ensure_ascii=False, default=str)
+    return hashlib.md5(raw.encode("utf-8")).hexdigest()
+
+
+def review_ok():
+    """Video hien tai da duoc Agent 5 duyet (hoac nguoi dung chap nhan) va chua bi doi sau do."""
+    r = meta.get("review") or {}
+    res = dub_result()
+    return bool(res and (r.get("approved") or r.get("forced")) and abs(r.get("mtime", 0) - res.stat().st_mtime) < 1)
+
+
+def show_review(r, ss):
+    st.write(f"Điểm chất lượng: **{r['score']}%** câu không có lỗi.")
+    ai = {int(k): v for k, v in r.get("ai", {}).items()}
+    for x in r["issues"]:
+        icon = "🔴" if x.get("nang", True) else "🟡"
+        st.markdown(f"{icon} **{x['mo_ta']}** → xử lý ở Agent {x['buoc']}")
+        for i in x["dong"][:5]:
+            s = ss[i]
+            d = ai.get(i, {})
+            line = f"- #{i + 1} [{fmt_t(s['start'])}] {s['text']} → _{s.get('vi', '')}_"
+            if d.get("sua"):
+                line += f"  ✏️ sửa: **{d['sua']}** ({d.get('loai', '')})"
+            st.markdown(line)
+        if len(x["dong"]) > 5:
+            st.caption(f"... và {len(x['dong']) - 5} câu khác")
+
+
+def run_stages(ss, start, o, whisper=None, force_asr=False):
+    box = [ss]
+
+    def a1():
+        if box[0] and not force_asr:
+            return f"đã có {len(box[0])} câu, dùng lại"
+        box[0], det = step_asr(progress(), whisper)
+        return f"{len(box[0])} câu, ngôn ngữ {det}"
+
+    def a2():
+        todo = sum(1 for s in box[0] if translate.needs_translation(s))
+        if meta.get("trans_ver") != translate.TRANS_VERSION:
+            st.write("Đọc cả tập để nắm nhân vật, xưng hô và sửa chữ nghe sai, rồi dịch lại toàn bộ...")
+            todo = len(box[0])
+        if todo:
+            step_translate(box[0], progress())
+        if o["char"] and any("speaker" not in s for s in box[0] if s.get("vi")):
+            st.write("Nhận diện nhân vật...")
+            step_speakers(box[0], progress())
+        return f"đã dịch {todo} câu" if todo else "đã dịch đủ, dùng lại"
+
+    def a3():
+        if not has_video:
+            return "bỏ qua (file chỉ có âm thanh)"
+        if not o["burn"]:
+            return "bỏ qua (đã tắt ghép phụ đề)"
+        if sub_fresh(box[0]):
+            return "phụ đề đã khớp, dùng lại"
+        st.write("Đang ghép phụ đề tiếng Việt vào hình (có thể mất vài phút)...")
+        step_burn(box[0])
+        return "đã ghép phụ đề vào video"
+
+    def a4():
+        key = dub_key(box[0], o)
+        if final_target(o).exists() and meta.get("dub_key") == key:
+            return "bản lồng tiếng đã khớp, dùng lại"
+        rep = step_dub(box[0], progress(), o["bg"], with_sub=o["burn"], auto_shorten=o["short"], by_char=o["char"])
+        show_dub_report(rep)
+        meta["dub_key"] = dub_key(box[0], o)
+        save_meta()
+        if o["char"]:
+            remember_voices(box[0])
+        return "đã lồng tiếng xong"
+
+    steps = {1: a1, 2: a2, 3: a3, 4: a4}
+    for n in range(start, 5):
+        agent(n, steps[n])
+    return box[0]
+
+
+def run_review(ss, o, rnd):
+    """Agent 5. Claude chi kiem tra cac cau moi / vua sua (cau da duyet ma khong doi thi dung lai)."""
+    out = {}
+
+    def a5():
+        old = meta.get("review") or {}
+        checked = {int(k): v for k, v in old.get("checked", {}).items()}
+        ai_all = {int(k): v for k, v in old.get("ai", {}).items()}
+        cur = {i: (s.get("vi") or "").strip() for i, s in enumerate(ss) if (s.get("vi") or "").strip()}
+        to_check = [i for i, v in cur.items() if checked.get(i) != v]
+        ai_all = {i: v for i, v in ai_all.items() if i in cur and i not in to_check}
+        st.write("Kiểm tra kỹ thuật: video, thời lượng, câu chưa dịch, giọng bị câm / bị cắt...")
+        tech = review.technical(ss, dub_result() or final_target(o), duration, pdir / "dub.wav",
+                                meta.get("dub_rep"), o["burn"])
+        if to_check and api_key:
+            st.write(f"Claude kiểm tra bản dịch {len(to_check)} câu (sai nghĩa, thiếu ý, xưng hô, tên riêng)...")
+            ai_all.update(review.ai_review(ss, to_check, src_code or meta.get("lang"), glossary,
+                                           api_key, model, progress(), bible=meta.get("bible")))
+            checked.update({i: cur[i] for i in to_check})
+        elif not api_key:
+            st.warning("Chưa có Claude API key nên chỉ kiểm tra kỹ thuật, không kiểm tra bản dịch.")
+        r = review.decide(ss, tech, ai_all)
+        show_review(r, ss)
+        res = dub_result()
+        meta["review"] = {**r, "checked": {str(k): v for k, v in checked.items()}, "round": rnd,
+                          "mtime": res.stat().st_mtime if res else 0}
+        save_meta()
+        out["r"] = r
+        if r["approved"]:
+            return f"ĐẠT ({r['score']}%) · được phép tải video"
+        return f"⚠️ chưa đạt ({r['score']}%) → quay lại Agent {r['back_to']}"
+
+    agent(5, a5, f" (lần {rnd})")
+    return out["r"]
+
+
+def apply_fixes(ss, r, o, state):
+    """Sua theo muc do loi. Tra ve (buoc bat dau chay lai, model nhan dang) hoac (None, None) neu khong tu sua duoc."""
+    back = r["back_to"]
+    ai = {int(k): v for k, v in r.get("ai", {}).items()}
+    if back == 1:
+        cur = meta.get("whisper") or whisper_choice
+        if cur == "auto":
+            cur = "large-v3" if asr._has_cuda() else "small"
+        nxt = UPGRADE.get(cur)
+        if asr_mode == "local" and nxt and not state.get("asr_up"):
+            state["asr_up"] = nxt
+            st.info(f"↩️ Agent 5 → Agent 1: nhận dạng lại bằng model **{nxt}** (chính xác hơn, chậm hơn).")
+            return 1, nxt
+        st.error("Agent 5: lời thoại gốc bị nhận dạng sai quá nhiều mà không thể tự nâng cấp thêm. "
+                 "Hãy bật tách giọng (Demucs) hoặc đổi cách nhận dạng ở thanh bên rồi chạy lại.")
+        return None, None
+    changed = 0
+    if back <= 2:
+        for x in r["issues"]:
+            if x["buoc"] != 2:
+                continue
+            for i in x["dong"]:
+                fix = ai.get(i, {}).get("sua", "")
+                ss[i]["vi"] = fix if fix and not translate.needs_translation({"vi": fix}) else ""  # "" -> dich lai
+                changed += 1
+        st.info(f"↩️ Agent 5 → Agent 2: sửa {changed} câu dịch lỗi, sau đó ghép phụ đề và lồng tiếng lại.")
+    if back <= 3:
+        meta["sub_hash"] = None
+    for x in r["issues"]:
+        if x["buoc"] != 4:
+            continue
+        if x.get("rut_gon") and api_key:
+            st.write(f"Nhờ Claude rút gọn {len(x['dong'])} câu đọc không kịp...")
+            translate.translate_segments(ss, src_code or meta.get("lang"), glossary, api_key, model,
+                                         on_batch=save, shorten=x["dong"], bible=meta.get("bible"))
+        elif "câm" in x["mo_ta"]:
+            drop_tts_cache(ss, x["dong"], o["char"])
+    if back == 4:
+        st.info("↩️ Agent 5 → Agent 4: lồng tiếng lại các câu bị lỗi.")
+    meta["dub_key"] = None
+    save(ss)
+    save_meta()
+    return back, None
+
+
+def run_all(ss, o):
+    state, start, whisper, force_asr = {}, 1, None, False
+    for rnd in range(1, max_rounds + 1):
+        ss = run_stages(ss, start, o, whisper, force_asr)
+        r = run_review(ss, o, rnd)
+        if r["approved"]:
+            return ss, True
+        if rnd == max_rounds:
+            break
+        start, whisper = apply_fixes(ss, r, o, state)
+        if start is None:
+            break
+        force_asr = start == 1
+    return ss, False
+
+
 with st.container(border=True):
-    st.markdown("**🚀 Chạy tự động:** Agent 1 nhận dạng → Agent 2 dịch → Agent 3 phụ đề → Agent 4 lồng tiếng")
-    a1, a2, a3 = st.columns(3)
-    auto_skip = a1.checkbox("Bỏ qua bước đã làm xong", value=True, key="auto_skip",
-                            help="Đã có kết quả nhận dạng / bản dịch thì dùng lại (tiết kiệm tiền API).")
-    auto_short = a1.checkbox("Tự rút gọn dòng quá dài", value=True, key="auto_short",
-                             help="Dòng nào đọc không kịp sẽ được Claude viết ngắn lại rồi đọc lại (rất ít phí).")
-    auto_char = a2.checkbox("Lồng tiếng theo nhân vật", value=True, key="auto_char")
-    auto_burn = a2.checkbox("Ghép phụ đề vào bản lồng tiếng", value=True, key="auto_burn", disabled=not has_video)
-    auto_subonly = a3.checkbox("Xuất thêm bản chỉ có phụ đề", value=False, key="auto_subonly",
+    st.markdown("**🤖 Dây chuyền tự động:** Agent 1 nhận dạng → Agent 2 dịch → Agent 3 ghép phụ đề → "
+                "Agent 4 lồng tiếng → Agent 5 kiểm duyệt (chưa đạt thì tự quay lại bước bị lỗi để sửa)")
+    a1c, a2c, a3c = st.columns(3)
+    auto_char = a1c.checkbox("Lồng tiếng theo nhân vật", value=True, key="auto_char")
+    auto_burn = a2c.checkbox("Ghép phụ đề vào video", value=True, key="auto_burn", disabled=not has_video)
+    auto_short = a3c.checkbox("Tự rút gọn dòng quá dài", value=True, key="auto_short",
+                              help="Dòng nào đọc không kịp sẽ được Claude viết ngắn lại rồi đọc lại (rất ít phí).")
+    auto_bg = a1c.checkbox("Dùng nhạc nền đã tách", value=True, key="auto_bg",
+                           disabled=not use_demucs and not bg_file.exists())
+    cast_frames = a2c.checkbox("Dùng hình ảnh video để phân vai", value=True, key="cast_frames",
                                disabled=not has_video,
-                               help="Thêm 1 lần mã hoá video nữa (chậm). Mặc định chỉ xuất bản lồng tiếng + phụ đề.")
-    auto_bg = a3.checkbox("Dùng nhạc nền đã tách", value=True, key="auto_bg",
-                          disabled=not use_demucs and not bg_file.exists())
-    if st.button("🚀 Tự động chạy 1 → 4", type="primary", key="btn_auto"):
-        ok = True
-        with st.status("Agent 1 · Nhận dạng giọng nói", expanded=True) as stt:
-            try:
-                if auto_skip and segs:
-                    st.write(f"Đã có {len(segs)} câu, dùng lại.")
-                else:
-                    segs, det = step_asr(progress())
-                    st.write(f"Nhận dạng được {len(segs)} câu (ngôn ngữ: {det}).")
-                stt.update(label="Agent 1 · Nhận dạng xong", state="complete", expanded=False)
-            except Exception as e:
-                stt.update(label=f"Agent 1 · Lỗi: {e}", state="error")
-                ok = False
-        if ok:
-            with st.status("Agent 2 · Dịch sang tiếng Việt", expanded=True) as stt:
-                try:
-                    todo = sum(1 for s in segs if translate.needs_translation(s))
-                    if auto_skip and todo == 0:
-                        st.write("Đã dịch đủ, dùng lại.")
-                    else:
-                        step_translate(segs, progress(), redo=not auto_skip)
-                        st.write("Dịch xong.")
-                    if auto_char and any("speaker" not in s for s in segs if s.get("vi")):
-                        st.write("Nhận diện nhân vật cho bản dịch cũ...")
-                        step_speakers(segs, progress())
-                    stt.update(label="Agent 2 · Dịch xong", state="complete", expanded=False)
-                except Exception as e:
-                    stt.update(label=f"Agent 2 · Lỗi: {e}", state="error")
-                    ok = False
-        if ok:
-            with st.status("Agent 3 · Phụ đề", expanded=True) as stt:
-                try:
-                    subtitle.write_srt(segs, pdir / "vi.srt")
-                    if auto_subonly and has_video:
-                        st.write("Đang xuất bản chỉ có phụ đề...")
-                        step_burn(segs)
-                    st.write("Đã tạo file phụ đề vi.srt.")
-                    stt.update(label="Agent 3 · Phụ đề xong", state="complete", expanded=False)
-                except Exception as e:
-                    stt.update(label=f"Agent 3 · Lỗi: {e}", state="error")
-                    ok = False
-        if ok:
-            with st.status("Agent 4 · Lồng tiếng", expanded=True) as stt:
-                try:
-                    rep = step_dub(segs, progress(), auto_bg and bg_file.exists(), with_sub=auto_burn,
-                                   auto_shorten=auto_short, by_char=auto_char)
-                    show_dub_report(rep)
-                    stt.update(label="Agent 4 · Lồng tiếng xong", state="complete", expanded=False)
-                except Exception as e:
-                    stt.update(label=f"Agent 4 · Lỗi: {e}", state="error")
-                    ok = False
+                               help="Câu nào chưa chắc ai nói, Claude xem khung hình (ai đang mở miệng, cận mặt) "
+                                    "để chốt. Tốn thêm rất ít phí.")
+    _guess = default_series(pdir.name)
+    if not (WORK / "_series" / f"{safe(_guess)}.json").exists() and st.session_state.get("last_series"):
+        _guess = st.session_state["last_series"]  # ten file khac kieu -> dung bo phim cua tap vua lam
+    series_name = a3c.text_input("Tên bộ phim (nhớ giọng nhân vật qua các tập)",
+                                 value=_guess, key=f"series_{pdir.name}",
+                                 help="Các tập cùng tên bộ phim dùng chung hồ sơ giọng: tập sau tự nhận ra nhân vật "
+                                      "và giữ đúng giọng lồng tiếng của từng vai.")
+    _known = known_names()
+    a3c.caption(("🎙️ Đã nhớ giọng: " + ", ".join(f"{k} ({v})" for k, v in _known.items())) if _known
+                else "🎙️ Bộ phim mới: giọng nhân vật sẽ được ghi nhớ sau tập này.")
+    o = {"char": auto_char, "burn": auto_burn and has_video, "short": auto_short,
+         "bg": auto_bg and (use_demucs or bg_file.exists())}
+    run_key = str(pdir.resolve())
+    ran = st.session_state.setdefault("auto_ran", set())
+    clicked = st.button("🚀 Chạy / tiếp tục 5 agent" if not review_ok() else "🔁 Chạy lại & kiểm duyệt lại",
+                        type="primary", key="btn_auto",
+                        help="Bước nào đã xong và không đổi sẽ được dùng lại (không tốn thêm tiền API).")
+    if clicked or (auto_start and run_key not in ran and not review_ok() and has_audio):
+        ran.add(run_key)
+        try:
+            segs, ok = run_all(segs, o)
+            if ok:
+                st.success("🎉 Agent 5 đã DUYỆT. Video sẵn sàng tải xuống ngay bên dưới.")
+            else:
+                st.error(f"Sau {max_rounds} lần sửa vẫn chưa đạt yêu cầu. Xem lỗi ở Agent 5 phía trên, sửa tay ở "
+                         "tab 2 rồi bấm Chạy / tiếp tục, hoặc tăng số lần sửa ở thanh bên.")
+        except Stop:
+            st.error("Dây chuyền dừng lại vì có lỗi (xem agent màu đỏ). Sửa xong bấm Chạy / tiếp tục: "
+                     "các bước đã xong sẽ được dùng lại.")
         bump()
-        if ok:
-            st.success(f"🎉 Hoàn tất cả 4 bước! Kết quả ở tab 4 bên dưới, thư mục: {pdir.resolve()}")
+
+    # ----- Kết quả cuối: chỉ cho tải khi Agent 5 duyệt -----
+    res = dub_result()
+    rv = meta.get("review") or {}
+    if res and review_ok():
+        st.markdown(f"### ✅ Thành phẩm đã duyệt ({rv.get('score', '?')}%)"
+                    + (" · _bạn chọn bỏ qua kiểm duyệt_" if rv.get("forced") and not rv.get("approved") else ""))
+        (st.video if res.suffix == ".mp4" else st.audio)(str(res))
+        save_box(res, f"{pdir.name}_long_tieng", "save_final")
+        st.button("🆕 Lưu xong rồi? Làm tập mới", key="btn_new_final", type="primary", on_click=new_episode,
+                  help="Bỏ chọn tập này để chọn video tập tiếp theo. Kết quả tập này vẫn được giữ.")
+    elif res:
+        if rv and abs(rv.get("mtime", 0) - res.stat().st_mtime) < 1:
+            st.warning(f"🔒 Agent 5 chưa duyệt video này ({rv.get('score', '?')}%). Chưa cho tải xuống.")
+            if st.button("⚠️ Vẫn cho tải (tôi tự chịu, bỏ qua kiểm duyệt)", key="btn_force"):
+                meta["review"] = {**rv, "forced": True}
+                save_meta()
+                st.rerun()
         else:
-            st.error("Dừng lại vì có lỗi. Sửa xong bấm chạy lại: các bước đã xong sẽ được bỏ qua.")
+            st.info("🔒 Video có thay đổi sau lần kiểm duyệt gần nhất. Bấm **Chạy / tiếp tục** để Agent 5 duyệt lại "
+                    "rồi mới tải được.")
 
 t1, t2, t3, t4 = st.tabs(["1️⃣ Nhận dạng", "2️⃣ Dịch & chỉnh sửa", "3️⃣ Phụ đề", "4️⃣ Lồng tiếng"])
 
@@ -483,7 +818,8 @@ with t2:
                 st.error(f"Lỗi dịch: {e}")
         st.caption("Sửa trực tiếp cột **Tiếng Việt** và **Nhân vật** trong bảng rồi bấm Lưu. "
                    "Cột **Tối đa** là số ký tự nên có để giọng đọc kịp.")
-        df = pd.DataFrame([{"#": i + 1, "Lúc": fmt_t(s["start"]), "Gốc": s["text"],
+        df = pd.DataFrame([{"#": i + 1, "Lúc": fmt_t(s["start"]),
+                            "Gốc": s["text"] + (f"  ✏️ {s['src_sua']}" if s.get("src_sua") else ""),
                             "Nhân vật": s.get("speaker", ""), "Tiếng Việt": s.get("vi", ""),
                             "Tối đa": translate.max_chars(segs, i)} for i, s in enumerate(segs)])
         edited = st.data_editor(
@@ -496,9 +832,17 @@ with t2:
                            "Nhân vật": st.column_config.TextColumn(width="small"),
                            "Tiếng Việt": st.column_config.TextColumn(width="large")})
         if st.button("💾 Lưu chỉnh sửa", key="btn_save"):
+            roles = translate.cast(meta.get("bible"))
             for i, row in enumerate(edited.to_dict("records")):
                 segs[i]["vi"] = str(row["Tiếng Việt"] or "").strip()
-                segs[i]["speaker"] = str(row["Nhân vật"] or "").strip()
+                new_sp = str(row["Nhân vật"] or "").strip()
+                if new_sp != segs[i].get("speaker", ""):  # doi nguoi noi -> gioi tinh theo nhan vat moi
+                    segs[i]["speaker"] = new_sp
+                    g = roles.get(new_sp) or ("nữ" if "nữ" in new_sp.lower() else "nam" if "nam" in new_sp.lower() else "")
+                    if g:
+                        segs[i]["gender"], segs[i]["speaker_ok"] = g, True
+                    else:
+                        segs[i].pop("speaker_ok", None)
             save(segs)
             bump()
             flash("Đã lưu chỉnh sửa.")
@@ -509,19 +853,17 @@ with t3:
     if not any(s.get("vi") for s in segs):
         st.warning("Hãy dịch xong ở bước 2 trước.")
     else:
-        srt = subtitle.write_srt(segs, pdir / "vi.srt")
-        st.download_button("⬇️ Tải file phụ đề .srt", srt.read_bytes(), file_name=f"{pdir.name}_vi.srt")
         if not has_video:
-            st.info("File chỉ có âm thanh nên không ghép phụ đề vào hình được; hãy dùng file .srt.")
-        elif st.button("🔥 Xuất video chỉ có phụ đề (không lồng tiếng)", key="btn_burn"):
+            st.info("File chỉ có âm thanh nên không ghép phụ đề vào hình được.")
+        elif st.button("🔥 Ghép lại phụ đề vào video", key="btn_burn"):
             with st.spinner("Đang ghép (có thể mất vài phút)..."):
                 try:
                     st.success(f"Xong: {step_burn(segs)}")
                 except Exception as e:
                     st.error(f"Lỗi: {e}")
         if out_sub.exists():
+            st.caption("Bản xem trước (chưa lồng tiếng). Video tải xuống chỉ mở sau khi Agent 5 duyệt.")
             st.video(str(out_sub))
-            save_box(out_sub, f"{pdir.name}_phu_de", "save_sub")
 
 # ---------------- Tab 4 ----------------
 with t4:
@@ -545,11 +887,13 @@ with t4:
                     except Exception as e:
                         st.error(f"Lỗi: {e}")
             vm = voice_map(segs)
-            vdf = pd.DataFrame([{"Nhân vật": k, "Số câu": v["lines"], "Giọng": v["voice"]} for k, v in vm.items()])
-            st.caption("Đổi giọng cho từng nhân vật ở cột **Giọng** (tên nhân vật sửa ở bảng bước 2).")
+            vdf = pd.DataFrame([{"Nhân vật": k, "Giới": v["gender"], "Số câu": v["lines"], "Giọng": v["voice"]}
+                                for k, v in vm.items()])
+            st.caption("Đổi giọng cho từng nhân vật ở cột **Giọng** (tên nhân vật sửa ở bảng bước 2). "
+                       "Vai nam chỉ nhận giọng Nam, vai nữ chỉ nhận giọng Nữ: chọn sai giới sẽ không được áp dụng.")
             vedit = st.data_editor(
                 vdf, key=f"voices_{pdir.name}_{st.session_state.get('ver', 0)}", hide_index=True,
-                disabled=["Nhân vật", "Số câu"], num_rows="fixed", width="stretch",
+                disabled=["Nhân vật", "Giới", "Số câu"], num_rows="fixed", width="stretch",
                 column_config={"Giọng": st.column_config.SelectboxColumn(
                     options=list(speakers.VOICE_PRESETS), required=True)})
             new_voices = {r["Nhân vật"]: {"voice": r["Giọng"]} for r in vedit.to_dict("records")}
@@ -589,15 +933,13 @@ with t4:
                 st.success("Xong!")
             except Exception as e:
                 st.error(f"Lỗi: {e}")
-        srt4 = subtitle.write_srt(segs, pdir / "vi.srt")
-        st.download_button("⬇️ Tải file phụ đề .srt", srt4.read_bytes(), file_name=f"{pdir.name}_vi.srt",
-                           key="dl_srt4")
         res = dub_result()
         if res:
             st.caption("🎬 Bản lồng tiếng có phụ đề" if res == out_dub_sub else "🎬 Bản lồng tiếng (không phụ đề)")
             (st.video if res.suffix == ".mp4" else st.audio)(str(res))
-            st.caption(f"File gốc: {res.resolve()}")
-            save_box(res, f"{pdir.name}_long_tieng", "save_dub")
+            if review_ok():
+                save_box(res, f"{pdir.name}_long_tieng", "save_dub")
+            else:
+                st.info("🔒 Chưa được tải: video cần Agent 5 duyệt. Bấm **🚀 Chạy / tiếp tục 5 agent** ở trên.")
         else:
-            st.info("🎬 Chưa có video lồng tiếng. Bấm **🎙️ Tạo bản lồng tiếng** ở trên, xong video (lồng tiếng + "
-                    "phụ đề) sẽ hiện ở đây, kèm nút lưu và tải xuống giống phần 3.")
+            st.info("🎬 Chưa có video lồng tiếng. Dây chuyền tự động ở trên sẽ tạo, hoặc bấm **🎙️ Tạo bản lồng tiếng**.")

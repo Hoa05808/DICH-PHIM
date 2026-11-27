@@ -60,8 +60,13 @@ def estimate_gender(wav16k, segs):
 
 
 def gender_of(s):
-    """Uu tien gioi tinh do tay > audio (neu chac) > Claude doan > nam."""
-    return s.get("gender_fix") or s.get("gender_audio") or s.get("gender") or "nam"
+    """Uu tien: gioi tinh do tay > gioi tinh cua NHAN VAT da xac dinh (noi dung + giong)
+    > audio (neu chac) > Claude doan > nam."""
+    if s.get("gender_fix"):
+        return s["gender_fix"]
+    if s.get("speaker_ok") and s.get("gender") in ("nam", "nữ"):
+        return s["gender"]
+    return s.get("gender_audio") or s.get("gender") or "nam"
 
 
 def speaker_of(s):
@@ -69,7 +74,20 @@ def speaker_of(s):
     return name or ("Nữ (chưa rõ tên)" if gender_of(s) == "nữ" else "Nam (chưa rõ tên)")
 
 
-def assign_voices(segs, saved=None):
+def assign_voices(segs, saved=None, merge=False):
+    """merge=True: chi 1 giong nam + 1 giong nu (moi vai nam dung giong cua vai nam chinh, tuong tu nu)."""
+    out = _assign(segs, saved)
+    if merge:
+        for g in ("nam", "nữ"):
+            same = [k for k, v in out.items() if v["gender"] == g]
+            if same:
+                main = max(same, key=lambda k: out[k]["lines"])
+                for k in same:
+                    out[k]["voice"] = out[main]["voice"]
+    return out
+
+
+def _assign(segs, saved=None):
     """Tra ve {nhan_vat: {"gender", "voice", "lines"}}. Giu lua chon da luu; nhan vat moi duoc
     gan giong theo thu tu so cau nhieu -> it, xoay vong cac giong cung gioi tinh."""
     saved = saved or {}
@@ -85,13 +103,13 @@ def assign_voices(segs, saved=None):
     for sp, st in sorted(stats.items(), key=lambda kv: -kv[1]["lines"]):
         g = "nữ" if st["nữ"] > st["nam"] else "nam"
         prev = saved.get(sp, {})
-        if prev.get("voice") in VOICE_PRESETS:
+        pool = FEMALE if g == "nữ" else MALE
+        if prev.get("voice") in pool:  # giong da chon tay, nhung KHONG cho giong nu doc vai nam va nguoc lai
             voice = prev["voice"]
         else:
-            pool = FEMALE if g == "nữ" else MALE
             voice = pool[used[g] % len(pool)]
             used[g] += 1
-        out[sp] = {"gender": prev.get("gender", g), "voice": voice, "lines": st["lines"]}
+        out[sp] = {"gender": g, "voice": voice, "lines": st["lines"]}
     return out
 
 

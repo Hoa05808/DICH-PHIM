@@ -1,4 +1,9 @@
 """Buoc 3: Nhan dang giong noi bang faster-whisper (tu dong chon GPU/CPU)."""
+import os
+# Bo cap phat Intel MKL cua ctranslate2 hay bao "mkl_malloc: failed to allocate memory" khi may con it RAM
+# (du van con du bo nho). Tat MKL -> dung bo cap phat thuong + oneDNN, do chinh xac nhu cu.
+# Phai dat TRUOC khi import ctranslate2 / faster_whisper.
+os.environ.setdefault("CT2_USE_MKL", "0")
 import wave
 from pathlib import Path
 
@@ -44,13 +49,42 @@ def _load_wav(path):
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
 
 
+MEMORY_MSG = ("Máy không đủ bộ nhớ (RAM) để chạy nhận dạng giọng nói. Hãy đóng bớt chương trình đang mở "
+              "(tab Chrome, ứng dụng ChatGPT, các cửa sổ CMD app cũ...) rồi bấm Chạy / tiếp tục. "
+              "Hoặc chọn 'Groq API' ở thanh bên để nhận dạng trên máy chủ (không tốn RAM máy).")
+
+
+def _is_oom(e) -> bool:
+    m = str(e).lower()
+    return "malloc" in m or "memory" in m or "bad_alloc" in m
+
+
+def _load_model(size, device, ctype, cb):
+    """Nap model; thieu bo nho thi thu lai voi it luong CPU hon (moi luong can them bo nho dem)."""
+    import gc
+    import os
+    from faster_whisper import WhisperModel
+    if device != "cpu":
+        return WhisperModel(size, device=device, compute_type=ctype)
+    last = None
+    # int16: do chinh xac tuong duong, nap model can it bo nho dem hon int8 (may it RAM van chay duoc)
+    for ct, threads in [(ctype, os.cpu_count() or 4), ("int16", os.cpu_count() or 4), ("int16", 2), ("int16", 1)]:
+        try:
+            return WhisperModel(size, device=device, compute_type=ct, cpu_threads=threads)
+        except RuntimeError as e:
+            if not _is_oom(e):
+                raise
+            last = e
+            gc.collect()
+            if cb:
+                cb(0.0, f"Thiếu bộ nhớ, thử lại cách nạp tiết kiệm RAM ({ct}, {threads} luồng)...")
+    raise RuntimeError(MEMORY_MSG) from last
+
+
 def _run(wav, language, size, device, ctype, duration, cb):
     from pipeline.compat import stub_av_if_blocked
     stub_av_if_blocked()
-    from faster_whisper import WhisperModel
-    import os
-    model = WhisperModel(size, device=device, compute_type=ctype,
-                         cpu_threads=(os.cpu_count() or 4) if device == "cpu" else 0)
+    model = _load_model(size, device, ctype, cb)
     # CPU: beam 1 nhanh gap ~2 lan, chat luong giam rat it; GPU du nhanh nen giu beam 5
     it, info = model.transcribe(
         _load_wav(wav), language=language, vad_filter=True, beam_size=5 if device == "cuda" else 1,
@@ -85,4 +119,9 @@ def transcribe(wav, language=None, model_choice="auto", duration=None, cb=None):
                 size = "small"
     if cb:
         cb(0.0, f"Dung CPU, model {size}...")
-    return _run(wav, language, size, "cpu", "int8", duration, cb)
+    try:
+        return _run(wav, language, size, "cpu", "int8", duration, cb)
+    except RuntimeError as e:
+        if _is_oom(e) and MEMORY_MSG not in str(e):
+            raise RuntimeError(MEMORY_MSG) from e
+        raise

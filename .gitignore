@@ -1,0 +1,15 @@
+# Bi mat: KHONG dua len GitHub (key bi lo se bi Anthropic tu dong vo hieu hoa)
+.env
+**/.env
+
+# Moi may tu tao (chay setup.bat)
+**/venv/
+**/venv_old/
+**/__pycache__/
+
+# Du lieu lam viec va video (nang)
+**/workspace/
+*.mp4
+*.mkv
+*.m4a
+*.wav
