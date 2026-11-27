@@ -1,0 +1,2301 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.64,
+  "text": "真吟",
+  "vi": "Chân Ngâm",
+  "pitch": 211,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 0.64,
+  "end": 1.8,
+  "text": "你嫁给周立销后",
+  "vi": "Sau khi con gả Lấy Chu Lập Tiêu",
+  "pitch": 225,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 1.8,
+  "end": 3.48,
+  "text": "一定要改改你娇小姐的脾气",
+  "vi": "Phải bỏ thói tiểu thư đi",
+  "pitch": 213,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 3.48,
+  "end": 4.72,
+  "text": "不是你嫁给周立销",
+  "vi": "Con đâu gả Lập Tiêu",
+  "pitch": 229,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 4.72,
+  "end": 5.84,
+  "text": "我嫁给周金川吗",
+  "vi": "Con gả Kim Xuyên à?",
+  "pitch": 232,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 6.2,
+  "end": 7.12,
+  "text": "你记错了",
+  "vi": "Nhớ nhầm rồi",
+  "pitch": 308,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 7.12,
+  "end": 8.4,
+  "text": "干妈就怕你记错了",
+  "vi": "Mẹ sợ con nhớ nhầm",
+  "pitch": 281,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 8.4,
+  "end": 9.32,
+  "text": "特意写了一封信",
+  "vi": "Mẹ viết thư riêng",
+  "pitch": 269,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 9.32,
+  "end": 9.92,
+  "text": "你看",
+  "vi": "Con xem",
+  "pitch": 281,
+  "gender_audio": "nữ",
+  "speaker": "Mẹ nuôi",
+  "gender": "nữ"
+ },
+ {
+  "start": 10.8,
+  "end": 12.12,
+  "text": "果然和梦里一样",
+  "vi": "Y như trong mơ",
+  "pitch": 182,
+  "gender_audio": "",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 12.12,
+  "end": 14.28,
+  "text": "我真的成了那本书的炮灰女配",
+  "vi": "Ta thành nữ phụ pháo hôi",
+  "pitch": 204,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 14.28,
+  "end": 15.8,
+  "text": "明明我选的周金川",
+  "vi": "Rõ ràng ta chọn Kim Xuyên",
+  "pitch": 192,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 15.8,
+  "end": 17.0,
+  "text": "可江明月一句话",
+  "vi": "Mà Minh Nguyệt một câu",
+  "pitch": 201,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 17.0,
+  "end": 18.24,
+  "text": "爸妈就偷偷换掉",
+  "vi": "Cha mẹ lén đổi người",
+  "pitch": 193,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 18.24,
+  "end": 19.6,
+  "text": "因为在那本书里",
+  "vi": "Vì trong cuốn sách đó",
+  "pitch": 239,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 19.6,
+  "end": 21.28,
+  "text": "江明月才是女主",
+  "vi": "Minh Nguyệt mới là nữ chính",
+  "pitch": 212,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 21.28,
+  "end": 22.76,
+  "text": "人人都喜欢她",
+  "vi": "Ai cũng thích cô ấy",
+  "pitch": 200,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 22.76,
+  "end": 23.84,
+  "text": "包括我的丈夫",
+  "vi": "Kể cả chồng ta",
+  "pitch": 208,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 24.48,
+  "end": 25.88,
+  "text": "甚至连星昏夜",
+  "vi": "Thậm chí Tinh Hôn Dạ",
+  "pitch": 229,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 25.88,
+  "end": 27.36,
+  "text": "她都丢下我独守空房",
+  "vi": "Bỏ ta ôm phòng không",
+  "pitch": 195,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 27.36,
+  "end": 29.6,
+  "text": "更让我万缘万晦的是地震那天",
+  "vi": "Đáng sợ nhất là hôm động đất",
+  "pitch": 222,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 29.6,
+  "end": 30.68,
+  "text": "我被衡量壓住",
+  "vi": "Ta bị xà nhà đè",
+  "pitch": 208,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 30.84,
+  "end": 31.84,
+  "text": "浑身都是血",
+  "vi": "Toàn thân đầy máu",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 32.64,
+  "end": 34.12,
+  "text": "可我的丈夫衝進來時",
+  "vi": "Nhưng chồng ta lao vào",
+  "pitch": 222,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 34.2,
+  "end": 35.2,
+  "text": "只看了我一眼",
+  "vi": "Chỉ liếc ta một cái",
+  "pitch": 205,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 35.32,
+  "end": 37.36,
+  "text": "就從我身旁跑過去救江明月",
+  "vi": "Chạy qua ta cứu Minh Nguyệt",
+  "pitch": 219,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 37.64,
+  "end": 38.88,
+  "text": "我不想當炮灰",
+  "vi": "Ta không muốn pháo hôi",
+  "pitch": 209,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 39.08,
+  "end": 40.04,
+  "text": "也不想死",
+  "vi": "Cũng không muốn chết",
+  "pitch": 200,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 40.2,
+  "end": 40.8,
+  "text": "珍言",
+  "vi": "Trân Ngôn",
+  "pitch": 242,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 40.92,
+  "end": 42.04,
+  "text": "你是不是心情不好",
+  "vi": "Cậu buồn à?",
+  "pitch": 281,
+  "gender_audio": "nữ",
+  "speaker": "Trân Ngôn",
+  "gender": "nữ"
+ },
+ {
+  "start": 42.12,
+  "end": 43.4,
+  "text": "要不要看乾媽血的信",
+  "vi": "Xem thư mẹ nuôi không?",
+  "pitch": 296,
+  "gender_audio": "nữ",
+  "speaker": "Trân Ngôn",
+  "gender": "nữ"
+ },
+ {
+  "start": 43.68,
+  "end": 44.48,
+  "text": "你再叨叨",
+  "vi": "Lải nhải quá",
+  "pitch": 219,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 44.6,
+  "end": 45.52,
+  "text": "我把你推殺堆裡",
+  "vi": "Ném cậu vào đống",
+  "pitch": 340,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 45.64,
+  "end": 46.52,
+  "text": "曬成乾屍",
+  "vi": "Phơi thành xác khô",
+  "pitch": 364,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 49.31,
+  "end": 50.47,
+  "text": "也不知道他們長什麼樣",
+  "vi": "Không biết họ trông thế nào",
+  "pitch": 317,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 50.51,
+  "end": 51.67,
+  "text": "要是太醜了怎麼辦",
+  "vi": "Lỡ xấu thì sao",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 52.11,
+  "end": 52.95,
+  "text": "你這麼激動",
+  "vi": "Kích động gì vậy",
+  "pitch": 229,
+  "gender_audio": "nữ",
+  "speaker": "Trân Ngôn",
+  "gender": "nữ"
+ },
+ {
+  "start": 52.95,
+  "end": 53.99,
+  "text": "我還以為你早知道",
+  "vi": "Tớ tưởng cậu biết rồi",
+  "pitch": 235,
+  "gender_audio": "nữ",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 53.99,
+  "end": 55.15,
+  "text": "他們長什麼樣了",
+  "vi": "Họ trông thế nào rồi",
+  "pitch": 176,
+  "gender_audio": "",
+  "speaker": "Chân Ngâm",
+  "gender": "nữ"
+ },
+ {
+  "start": 55.95,
+  "end": 56.91,
+  "text": "我哪知道啊",
+  "vi": "Tớ biết đâu",
+  "pitch": 271,
+  "gender_audio": "nữ",
+  "speaker": "Trân Ngôn",
+  "gender": "nữ"
+ },
+ {
+  "start": 56.99,
+  "end": 57.99,
+  "text": "不過不管長什麼樣",
+  "vi": "Nhưng dù trông thế nào",
+  "pitch": 302,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 57.99,
+  "end": 59.27,
+  "text": "他們都是最偉大的人",
+  "vi": "Họ đều là những người vĩ đại nhất",
+  "pitch": 290,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 60.67,
+  "end": 61.55,
+  "text": "不管嫁給誰",
+  "vi": "Dù gả cho ai",
+  "pitch": 184,
+  "gender_audio": "",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 61.55,
+  "end": 62.83,
+  "text": "都逃不過書中的命運",
+  "vi": "Cũng không thoát khỏi số phận trong sách",
+  "pitch": 190,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 62.83,
+  "end": 64.19,
+  "text": "最後都會喜歡姜明月",
+  "vi": "Cuối cùng đều sẽ thích Khương Minh Nguyệt",
+  "pitch": 177,
+  "gender_audio": "",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 64.19,
+  "end": 65.39,
+  "text": "也沒什麼好期待的",
+  "vi": "Cũng chẳng có gì đáng mong",
+  "pitch": 204,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 65.75,
+  "end": 66.35,
+  "text": "你們好",
+  "vi": "Chào các anh",
+  "pitch": 333,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 66.35,
+  "end": 67.31,
+  "text": "我叫姜明月",
+  "vi": "Tôi là Khương Minh Nguyệt",
+  "pitch": 314,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 67.31,
+  "end": 68.43,
+  "text": "是來找周金川的",
+  "vi": "Đến tìm Chu Kim Xuyên",
+  "pitch": 302,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 68.79,
+  "end": 69.35,
+  "text": "您好",
+  "vi": "Chào cô",
+  "pitch": 151,
+  "gender_audio": "",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 69.35,
+  "end": 70.19,
+  "text": "我是周金川",
+  "vi": "Tôi là Chu Kim Xuyên",
+  "pitch": 130,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 70.19,
+  "end": 71.07,
+  "text": "一路上辛苦了",
+  "vi": "Đi đường vất vả rồi",
+  "pitch": 127,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 74.7,
+  "end": 76.5,
+  "text": "這人沒看上我呀",
+  "vi": "Người này không ưng mình à",
+  "pitch": 138,
+  "gender_audio": "nam",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 76.86,
+  "end": 77.7,
+  "text": "我叫周金川",
+  "vi": "Tôi là Chu Kim Xuyên",
+  "pitch": 147,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 77.7,
+  "end": 79.02,
+  "text": "是三一九團的副整委",
+  "vi": "Phó chính ủy 319",
+  "pitch": 146,
+  "gender_audio": "nam",
+  "speaker": "",
+  "gender": "nam"
+ },
+ {
+  "start": 79.02,
+  "end": 80.38,
+  "text": "這位是咱們特戰營營長",
+  "vi": "Đây là doanh trưởng đặc chủng của chúng tôi",
+  "pitch": 134,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 80.38,
+  "end": 80.98,
+  "text": "周立宵",
+  "vi": "Chu Lập Tiêu",
+  "pitch": 113,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 80.98,
+  "end": 81.66,
+  "text": "你們好",
+  "vi": "Chào các đồng chí",
+  "pitch": 267,
+  "gender_audio": "nữ",
+  "speaker": "Chu Lập Tiêu",
+  "gender": "nam"
+ },
+ {
+  "start": 81.66,
+  "end": 83.02,
+  "text": "這是我妹妹姜真一",
+  "vi": "Đây là em gái tôi, Khương Chân Nhất",
+  "pitch": 286,
+  "gender_audio": "nữ",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 83.02,
+  "end": 85.02,
+  "text": "不停怨眉黃黃的寫在臉上啊",
+  "vi": "Bực bội cứ hiện hết lên mặt kìa",
+  "pitch": 131,
+  "gender_audio": "nam",
+  "speaker": "Khương Chân Nhất",
+  "gender": "nữ"
+ },
+ {
+  "start": 85.22,
+  "end": 86.22,
+  "text": "那我們先去招待所",
+  "vi": "Vậy ta đi nhà khách trước",
+  "pitch": 150,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 86.22,
+  "end": 86.82,
+  "text": "周營長",
+  "vi": "Doanh trưởng Chu",
+  "pitch": 122,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 86.82,
+  "end": 88.18,
+  "text": "你幫小江同志把行李拿一下",
+  "vi": "Anh giúp đồng chí Khương xách hành lý",
+  "pitch": 120,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 88.7,
+  "end": 91.06,
+  "text": "討厭嗎",
+  "vi": "Ghét tôi à?",
+  "pitch": 157,
+  "gender_audio": "",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 91.26,
+  "end": 92.18,
+  "text": "你還愣著幹嘛",
+  "vi": "Còn đứng ngây ra làm gì?",
+  "pitch": 286,
+  "gender_audio": "nữ",
+  "speaker": "Khương Chân Nhất",
+  "gender": "nữ"
+ },
+ {
+  "start": 92.18,
+  "end": 93.34,
+  "text": "趕緊跟上周明長啊",
+  "vi": "Mau theo kịp doanh trưởng Chu đi",
+  "pitch": 327,
+  "gender_audio": "nữ",
+  "speaker": "Khương Chân Nhất",
+  "gender": "nữ"
+ },
+ {
+  "start": 93.94,
+  "end": 95.34,
+  "text": "別逼我在外面刪你啊",
+  "vi": "Đừng ép tôi xóa anh ngay ngoài này!",
+  "pitch": 242,
+  "gender_audio": "nữ",
+  "speaker": "Khương Chân Nhất",
+  "gender": "nữ"
+ },
+ {
+  "start": 96.06,
+  "end": 97.46,
+  "text": "我没他从小交气",
+  "vi": "Từ nhỏ không hợp",
+  "pitch": 291,
+  "gender_audio": "nữ",
+  "speaker": "",
+  "gender": "nam"
+ },
+ {
+  "start": 97.46,
+  "end": 98.5,
+  "text": "坐了这么多天车",
+  "vi": "Ngồi xe nhiều ngày quá rồi",
+  "pitch": 258,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 98.5,
+  "end": 99.34,
+  "text": "脾气有些大",
+  "vi": "Tính khí hơi nóng nảy",
+  "pitch": 235,
+  "gender_audio": "nữ",
+  "speaker": "Khương Chân Nhất",
+  "gender": "nữ"
+ },
+ {
+  "start": 99.34,
+  "end": 100.18,
+  "text": "过会儿就好了",
+  "vi": "Lát nữa sẽ ổn thôi",
+  "pitch": 221,
+  "gender_audio": "nữ",
+  "speaker": "Khương Chân Nhất",
+  "gender": "nữ"
+ },
+ {
+  "start": 100.18,
+  "end": 100.94,
+  "text": "走吧",
+  "vi": "Đi thôi",
+  "pitch": 251,
+  "gender_audio": "nữ",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 102.22,
+  "end": 103.74,
+  "text": "我以后叫你周大哥吧",
+  "vi": "Sau này em gọi anh là anh Chu nhé",
+  "pitch": 276,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 103.74,
+  "end": 104.74,
+  "text": "你们这里条件",
+  "vi": "Điều kiện ở đây",
+  "pitch": 252,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 104.74,
+  "end": 105.94,
+  "text": "比我想的还要艰苦",
+  "vi": "Còn gian khổ hơn tôi nghĩ",
+  "pitch": 225,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 105.94,
+  "end": 107.34,
+  "text": "我果然没有选错",
+  "vi": "Tôi quả nhiên không chọn nhầm",
+  "pitch": 222,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 107.34,
+  "end": 109.3,
+  "text": "周金川官职高又温柔",
+  "vi": "Chu Kim Xuyên chức cao lại dịu dàng",
+  "pitch": 262,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 109.3,
+  "end": 110.94,
+  "text": "比姜真妮那个强多了",
+  "vi": "Hơn Khương Chân Ni nhiều",
+  "pitch": 258,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 110.94,
+  "end": 112.34,
+  "text": "梦里的男主姓周",
+  "vi": "Nam chính trong mộng họ Chu",
+  "pitch": 222,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 112.34,
+  "end": 113.82,
+  "text": "出身京市大院",
+  "vi": "Xuất thân đại viện kinh thành",
+  "pitch": 244,
+  "gender_audio": "nữ",
+  "speaker": "Khương Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 113.82,
+  "end": 115.58,
+  "text": "后来靠军工成了上将",
+  "vi": "Sau làm thượng tướng",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 115.58,
+  "end": 116.94,
+  "text": "整个西北",
+  "vi": "Cả Tây Bắc",
+  "pitch": 232,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 116.94,
+  "end": 118.62,
+  "text": "复合条件的就他们两个",
+  "vi": "Đủ điều kiện chỉ có họ",
+  "pitch": 232,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 118.62,
+  "end": 119.82,
+  "text": "周金川一看就是",
+  "vi": "Chu Kim Xuyên thì",
+  "pitch": 227,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 119.82,
+  "end": 120.82,
+  "text": "那个大院子弟",
+  "vi": "Đệ tử đại viện",
+  "pitch": 267,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 120.82,
+  "end": 121.98,
+  "text": "我绝不会选错",
+  "vi": "Ta chẳng chọn sai",
+  "pitch": 182,
+  "gender_audio": "",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 121.98,
+  "end": 123.26,
+  "text": "姜真妮你就守着",
+  "vi": "Chân Ni, cứ giữ lấy",
+  "pitch": 239,
+  "gender_audio": "nữ",
+  "speaker": "Giang Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 123.26,
+  "end": 124.54,
+  "text": "你这个穷酸男人",
+  "vi": "Thằng nghèo mạt này",
+  "pitch": 213,
+  "gender_audio": "nữ",
+  "speaker": "Giang Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 124.54,
+  "end": 125.94,
+  "text": "看着我以后见过",
+  "vi": "Nhìn ta gặp đủ người",
+  "pitch": 212,
+  "gender_audio": "nữ",
+  "speaker": "Giang Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 125.94,
+  "end": 126.78,
+  "text": "嫁入高门",
+  "vi": "Gả hào môn",
+  "pitch": 211,
+  "gender_audio": "nữ",
+  "speaker": "Giang Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 126.78,
+  "end": 128.18,
+  "text": "待在烂泥里养望我吧",
+  "vi": "Chôn chân bùn lầy đi",
+  "pitch": 258,
+  "gender_audio": "nữ",
+  "speaker": "Giang Minh Nguyệt",
+  "gender": "nữ"
+ },
+ {
+  "start": 128.18,
+  "end": 129.46,
+  "text": "因为我们没有结婚证",
+  "vi": "Chưa có hôn thú",
+  "pitch": 125,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 129.46,
+  "end": 131.1,
+  "text": "所以还不能去后庆古药房子",
+  "vi": "Nên chưa vào Hậu Khánh",
+  "pitch": 116,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 131.1,
+  "end": 132.66,
+  "text": "你们暂时只能住在招待所里",
+  "vi": "Tạm ở nhà khách đã nhé",
+  "pitch": 109,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 132.66,
+  "end": 134.02,
+  "text": "好 听你们的安排",
+  "vi": "Được, nghe sắp xếp",
+  "pitch": 216,
+  "gender_audio": "nữ",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 134.02,
+  "end": 135.22,
+  "text": "其实长得也不难看",
+  "vi": "Cũng chẳng xấu",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 135.22,
+  "end": 136.42,
+  "text": "线条还挺硬朗",
+  "vi": "Đường nét khá rắn rỏi",
+  "pitch": 241,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 136.78,
+  "end": 138.58,
+  "text": "只可惜周京川眼光不行",
+  "vi": "Tiếc Chu Kim Xuyên mắt kém",
+  "pitch": 219,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 138.58,
+  "end": 140.42,
+  "text": "会喜欢江明月那种装祸",
+  "vi": "Lại thích loại Giang Minh Nguyệt giả tạo",
+  "pitch": 242,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 141.82,
+  "end": 143.82,
+  "text": "我们这边招待所条件也很艰苦",
+  "vi": "Nhà khách bên ta cũng khổ lắm",
+  "pitch": 130,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 143.82,
+  "end": 144.62,
+  "text": "都是平房",
+  "vi": "Nhà trệt cả",
+  "pitch": 123,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 144.62,
+  "end": 145.54,
+  "text": "你们客服一下",
+  "vi": "Các anh tiếp đãi đi",
+  "pitch": 125,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 146.02,
+  "end": 146.94,
+  "text": "你带小江姑娘",
+  "vi": "Dẫn cô Giang",
+  "pitch": 130,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 146.94,
+  "end": 148.3,
+  "text": "去二排右边那个房间",
+  "vi": "Đi phòng bên phải dãy hai",
+  "pitch": 125,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 149.82,
+  "end": 151.86,
+  "text": "反正这些男人都喜欢江明月",
+  "vi": "Họ đều thích Giang Minh Nguyệt",
+  "pitch": 225,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 151.86,
+  "end": 153.46,
+  "text": "我也没必要给他好脸色",
+  "vi": "Ta chẳng cần nịnh hắn",
+  "pitch": 196,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 153.46,
+  "end": 154.7,
+  "text": "最好嫌弃我",
+  "vi": "Hắn chê ta thì hay",
+  "pitch": 235,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 154.7,
+  "end": 156.02,
+  "text": "赶紧开证明让我走",
+  "vi": "Mau làm giấy cho ta đi",
+  "pitch": 194,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 156.38,
+  "end": 157.14,
+  "text": "这么脏的箱子",
+  "vi": "Vali dơ quá",
+  "pitch": 390,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 157.14,
+  "end": 158.18,
+  "text": "怎么能往床上放",
+  "vi": "Sao lại để lên giường",
+  "pitch": 314,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 158.62,
+  "end": 159.18,
+  "text": "不行",
+  "vi": "Không",
+  "pitch": 386,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 159.18,
+  "end": 159.9,
+  "text": "不能放地上",
+  "vi": "Đừng để đất",
+  "pitch": 381,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 159.9,
+  "end": 161.18,
+  "text": "会把我箱子弄脏的",
+  "vi": "Sẽ làm bẩn vali của ta",
+  "pitch": 364,
+  "gender_audio": "nữ",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 161.5,
+  "end": 165.33,
+  "text": "放椅子上",
+  "vi": "Để lên ghế đi",
+  "pitch": 274,
+  "gender_audio": "nữ",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 165.57,
+  "end": 170.32,
+  "text": "你身上都是土",
+  "vi": "Người anh dính đầy bụi đất",
+  "pitch": 294,
+  "gender_audio": "nữ",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 170.32,
+  "end": 171.32,
+  "text": "不能坐在床上",
+  "vi": "Không được ngồi giường",
+  "pitch": 271,
+  "gender_audio": "nữ",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 171.88,
+  "end": 172.68,
+  "text": "小姑奶奶",
+  "vi": "Tiểu tổ tông ơi",
+  "pitch": 105,
+  "gender_audio": "nam",
+  "speaker": "Chu Kim Xuyên",
+  "gender": "nam"
+ },
+ {
+  "start": 173.04,
+  "end": 174.2,
+  "text": "房间里就一把椅子",
+  "vi": "Phòng chỉ có 1 ghế",
+  "pitch": 115,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 174.36,
+  "end": 175.12,
+  "text": "放了行李箱",
+  "vi": "Để vali rồi",
+  "pitch": 89,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 175.12,
+  "end": 175.88,
+  "text": "你让我坐那儿",
+  "vi": "Ta ngồi đâu?",
+  "pitch": 89,
+  "gender_audio": "nam",
+  "speaker": "Giang Chân Ni",
+  "gender": "nữ"
+ },
+ {
+  "start": 176.0,
+  "end": 177.36,
+  "text": "反正不能坐在床上",
+  "vi": "Dù sao không được ngồi trên giường",
+  "pitch": 254,
+  "gender_audio": "nữ",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 178.44,
+  "end": 178.92,
+  "text": "行",
+  "vi": "Được",
+  "pitch": 91,
+  "gender_audio": "nam",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 178.92,
+  "end": 179.88,
+  "text": "你再屋里休息一下",
+  "vi": "Em nghỉ trong phòng đi",
+  "pitch": 100,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 179.88,
+  "end": 180.64,
+  "text": "我出去转转",
+  "vi": "Anh ra ngoài đi dạo",
+  "pitch": 95,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 180.64,
+  "end": 181.84,
+  "text": "按小时候带你去吃饭",
+  "vi": "Như hồi nhỏ dẫn em đi ăn",
+  "pitch": 86,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 183.12,
+  "end": 183.8,
+  "text": "又怎么了",
+  "vi": "Lại sao nữa?",
+  "pitch": 134,
+  "gender_audio": "nam",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 184.88,
+  "end": 185.84,
+  "text": "我想洗澡",
+  "vi": "Em muốn tắm",
+  "pitch": 235,
+  "gender_audio": "nữ",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 186.44,
+  "end": 187.0,
+  "text": "现在",
+  "vi": "Bây giờ à",
+  "pitch": 123,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 187.44,
+  "end": 188.64,
+  "text": "对 现在",
+  "vi": "Ừ, bây giờ",
+  "pitch": 229,
+  "gender_audio": "nữ",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 189.8,
+  "end": 190.92,
+  "text": "行吧 我带你过去",
+  "vi": "Được rồi, anh dẫn em qua",
+  "pitch": 103,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 190.92,
+  "end": 191.88,
+  "text": "不过你要速度快点",
+  "vi": "Nhưng em phải nhanh lên",
+  "pitch": 90,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 191.88,
+  "end": 192.72,
+  "text": "为什么",
+  "vi": "Sao vậy?",
+  "pitch": 262,
+  "gender_audio": "nữ",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 192.92,
+  "end": 193.96,
+  "text": "因为这里只有男早堂",
+  "vi": "Vì ở đây chỉ có phòng tắm nam",
+  "pitch": 131,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 193.96,
+  "end": 194.76,
+  "text": "没有你早堂",
+  "vi": "Không có phòng tắm nữ",
+  "pitch": 88,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 195.84,
+  "end": 196.88,
+  "text": "总比臭这强",
+  "vi": "Còn hơn cái mùi này",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 197.24,
+  "end": 198.64,
+  "text": "让他在门口守着就行",
+  "vi": "Để hắn canh ở cửa là được",
+  "pitch": 234,
+  "gender_audio": "nữ",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 203.32,
+  "end": 203.92,
+  "text": "洗好了",
+  "vi": "Tắm xong rồi",
+  "pitch": 106,
+  "gender_audio": "nam",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 203.92,
+  "end": 205.16,
+  "text": "得赶紧放下东西去吃饭",
+  "vi": "Phải cất đồ rồi đi ăn ngay",
+  "pitch": 107,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 206.0,
+  "end": 209.52,
+  "text": "你还去洗澡啦",
+  "vi": "Em đi tắm rồi à?",
+  "pitch": 281,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 209.52,
+  "end": 210.32,
+  "text": "你知道不知道",
+  "vi": "Em biết không?",
+  "pitch": 281,
+  "gender_audio": "nữ",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 210.32,
+  "end": 211.44,
+  "text": "大家都在等你呢",
+  "vi": "Mọi người đều đang đợi em",
+  "pitch": 348,
+  "gender_audio": "nữ",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 212.68,
+  "end": 213.28,
+  "text": "大家",
+  "vi": "Mọi người",
+  "pitch": 320,
+  "gender_audio": "nữ",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 213.68,
+  "end": 215.0,
+  "text": "不就是你和周大哥吗",
+  "vi": "Chẳng phải chỉ có em và anh Chu sao",
+  "pitch": 267,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 215.0,
+  "end": 216.32,
+  "text": "你们饿了可以先吃呀",
+  "vi": "Đói thì cứ ăn trước đi",
+  "pitch": 281,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 216.76,
+  "end": 217.48,
+  "text": "没关系的",
+  "vi": "Không sao đâu",
+  "pitch": 144,
+  "gender_audio": "nam",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 217.84,
+  "end": 218.88,
+  "text": "刚好这会儿人少",
+  "vi": "Đúng lúc này người ít",
+  "pitch": 126,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 219.08,
+  "end": 220.2,
+  "text": "你们也不会不自在",
+  "vi": "Các anh cũng sẽ không thấy gượng",
+  "pitch": 114,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 221.44,
+  "end": 222.76,
+  "text": "先去把饭菜端出来",
+  "vi": "Mau bưng cơm nước ra đi",
+  "pitch": 132,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 225.41,
+  "end": 226.57,
+  "text": "白裙子的是嫂子",
+  "vi": "Người mặc váy trắng là chị dâu",
+  "pitch": 143,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 226.57,
+  "end": 227.45,
+  "text": "可真好看啊",
+  "vi": "Đẹp thật đấy",
+  "pitch": 206,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 227.97,
+  "end": 229.05,
+  "text": "没事干了是吧",
+  "vi": "Rảnh rỗi quá nhỉ",
+  "pitch": 222,
+  "gender_audio": "nữ",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 229.05,
+  "end": 230.21,
+  "text": "滚去把猪腱刷了",
+  "vi": "Cút đi rửa giò heo",
+  "pitch": 180,
+  "gender_audio": "",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 230.57,
+  "end": 231.49,
+  "text": "嘴上麻烦",
+  "vi": "Miệng thì phiền phức",
+  "pitch": 83,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 231.61,
+  "end": 232.89,
+  "text": "心里却美滋滋的",
+  "vi": "Trong lòng lại vui sướng",
+  "pitch": 88,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 235.67,
+  "end": 236.19,
+  "text": "坐吧",
+  "vi": "Ngồi đi",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 241.53,
+  "end": 242.41,
+  "text": "我妹娇气惯了",
+  "vi": "Em tôi nuông",
+  "pitch": 252,
+  "gender_audio": "nữ",
+  "speaker": "",
+  "gender": "nam"
+ },
+ {
+  "start": 242.41,
+  "end": 243.21,
+  "text": "让你受累了",
+  "vi": "Làm khổ em rồi",
+  "pitch": 216,
+  "gender_audio": "nữ",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 244.29,
+  "end": 245.01,
+  "text": "我乐意",
+  "vi": "Tôi tình nguyện",
+  "pitch": 96,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 245.29,
+  "end": 248.23,
+  "text": "不喜欢",
+  "vi": "Không thích",
+  "pitch": 400,
+  "gender_audio": "nữ",
+  "speaker": "Em gái",
+  "gender": "nữ"
+ },
+ {
+  "start": 248.47,
+  "end": 249.11,
+  "text": "吃不惯吗",
+  "vi": "Ăn không quen à?",
+  "pitch": 116,
+  "gender_audio": "nam",
+  "speaker": "Anh",
+  "gender": "nam"
+ },
+ {
+  "start": 249.59,
+  "end": 250.87,
+  "text": "我妹她从小就挑食",
+  "vi": "Em tôi kén ăn lắm",
+  "pitch": 235,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 250.87,
+  "end": 251.63,
+  "text": "不吃肥肉",
+  "vi": "Không ăn mỡ",
+  "pitch": 179,
+  "gender_audio": "",
+  "speaker": ""
+ },
+ {
+  "start": 251.87,
+  "end": 256.58,
+  "text": "爸 赶紧吃吧",
+  "vi": "Bố ơi, ăn đi ạ",
+  "pitch": 400,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 257.18,
+  "end": 257.7,
+  "text": "谢谢",
+  "vi": "Cảm ơn",
+  "pitch": 248,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 259.14,
+  "end": 259.98,
+  "text": "才认识多久",
+  "vi": "Mới quen mà",
+  "pitch": 222,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 259.98,
+  "end": 261.5,
+  "text": "周立销就开始围着她转了",
+  "vi": "Lập Tiêu quấn lấy cô ấy",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 261.66,
+  "end": 263.26,
+  "text": "所有人都该围着我转才是",
+  "vi": "Ai cũng phải chiều tôi mới đúng",
+  "pitch": 239,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 263.78,
+  "end": 264.34,
+  "text": "吃完饭",
+  "vi": "Ăn xong",
+  "pitch": 118,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 264.34,
+  "end": 265.26,
+  "text": "你们先回招待所",
+  "vi": "Về trước đi",
+  "pitch": 110,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 265.26,
+  "end": 266.3,
+  "text": "等开完会再过来",
+  "vi": "Họp xong sẽ qua",
+  "pitch": 108,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 266.3,
+  "end": 267.26,
+  "text": "带你们去附近转转",
+  "vi": "Dẫn đi dạo quanh",
+  "pitch": 165,
+  "gender_audio": "",
+  "speaker": ""
+ },
+ {
+  "start": 267.42,
+  "end": 269.3,
+  "text": "没想到周金川这么年轻有为",
+  "vi": "Trẻ mà tài giỏi thế",
+  "pitch": 262,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 269.3,
+  "end": 270.3,
+  "text": "真是太厉害了",
+  "vi": "Giỏi thật đấy",
+  "pitch": 274,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 271.38,
+  "end": 272.38,
+  "text": "可怕你得意死了",
+  "vi": "Đắc ý quá rồi",
+  "pitch": 239,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 272.42,
+  "end": 273.78,
+  "text": "下次给我把嘴巴闭好了",
+  "vi": "Lần sau im mồm đi",
+  "pitch": 267,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 273.78,
+  "end": 274.82,
+  "text": "再敢说我不爱听的",
+  "vi": "Dám nói nữa à",
+  "pitch": 250,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 274.82,
+  "end": 275.62,
+  "text": "我指定删你",
+  "vi": "Tôi sẽ xoá tên cậu",
+  "pitch": 200,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 276.66,
+  "end": 278.3,
+  "text": "你说你第一次见对象吃饭",
+  "vi": "Ra mắt đã kén chọn",
+  "pitch": 333,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 278.3,
+  "end": 279.38,
+  "text": "就挑三减四的",
+  "vi": "Kén cá chọn canh",
+  "pitch": 276,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 279.38,
+  "end": 280.9,
+  "text": "别人还以为你没家教呢",
+  "vi": "Người ta tưởng cậu mất dạy",
+  "pitch": 289,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 281.34,
+  "end": 282.7,
+  "text": "我妈不是忙着教你吗",
+  "vi": "Mẹ đang dạy cậu mà",
+  "pitch": 283,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 282.7,
+  "end": 284.1,
+  "text": "所以我没家教不是很正常",
+  "vi": "Thiếu dạy thì có sao",
+  "pitch": 248,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 284.1,
+  "end": 284.58,
+  "text": "你",
+  "vi": "Cậu",
+  "pitch": 195,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 285.74,
+  "end": 286.38,
+  "text": "江真你",
+  "vi": "Chân ơi!",
+  "pitch": 400,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 286.38,
+  "end": 287.78,
+  "text": "你这样说太没良心了",
+  "vi": "Vô lương tâm quá",
+  "pitch": 327,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 287.78,
+  "end": 289.02,
+  "text": "干妈那么关心你",
+  "vi": "Mẹ nuôi quan tâm cậu thế",
+  "pitch": 291,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 289.5,
+  "end": 290.3,
+  "text": "闭嘴吧",
+  "vi": "Im miệng đi",
+  "pitch": 360,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 290.58,
+  "end": 291.18,
+  "text": "这么爱演",
+  "vi": "Làm màu",
+  "pitch": 229,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 291.18,
+  "end": 292.14,
+  "text": "怎么不去马戏团",
+  "vi": "Sao không đi xiếc",
+  "pitch": 274,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 292.5,
+  "end": 296.29,
+  "text": "等你嫁给穷酸男人过苦日子",
+  "vi": "Gả cho thằng nghèo khổ cực đi",
+  "pitch": 250,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 296.29,
+  "end": 297.65,
+  "text": "看你还怎么嚣张",
+  "vi": "Xem cô còn ngông được nữa",
+  "pitch": 232,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 298.01,
+  "end": 300.31,
+  "text": "看上那姑娘了",
+  "vi": "Để mắt tới cô gái đó rồi",
+  "pitch": 400,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 300.59,
+  "end": 303.78,
+  "text": "你不是最讨厌",
+  "vi": "Chẳng phải cậu ghét nhất",
+  "pitch": 222,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 303.78,
+  "end": 304.58,
+  "text": "娇滴滴的姑娘",
+  "vi": "Gái õng ẹo",
+  "pitch": 139,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 304.58,
+  "end": 305.46,
+  "text": "嫌弃麻烦吗",
+  "vi": "Ghét phiền phức à?",
+  "pitch": 112,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 306.34,
+  "end": 307.42,
+  "text": "别人嫁的是麻烦",
+  "vi": "Người khác phiền",
+  "pitch": 216,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 307.42,
+  "end": 309.42,
+  "text": "自己家的 那就不叫麻烦",
+  "vi": "Nhà mình thì không phải phiền",
+  "pitch": 400,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 309.42,
+  "end": 310.42,
+  "text": "那一会儿开完会",
+  "vi": "Vậy họp xong",
+  "pitch": 208,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 310.42,
+  "end": 312.42,
+  "text": "去找老娇把结婚申请批了",
+  "vi": "Tìm Lão Kiều duyệt đơn cưới",
+  "pitch": 113,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 312.42,
+  "end": 313.42,
+  "text": "恐怕不行",
+  "vi": "Không được đâu",
+  "pitch": 348,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 313.42,
+  "end": 314.42,
+  "text": "人家没看上我",
+  "vi": "Người ta không thèm tôi",
+  "pitch": 98,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 314.42,
+  "end": 316.42,
+  "text": "谁敢看不上京市大院出来",
+  "vi": "ai dám chê người từ đại viện Kinh thị",
+  "pitch": 185,
+  "gender_audio": "",
+  "speaker": ""
+ },
+ {
+  "start": 316.42,
+  "end": 317.42,
+  "text": "别乱说",
+  "vi": "Đừng nói bậy",
+  "pitch": 224,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 317.42,
+  "end": 318.42,
+  "text": "放心吧",
+  "vi": "Yên tâm đi",
+  "pitch": 303,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 318.42,
+  "end": 319.42,
+  "text": "你的身份肯定给你保密",
+  "vi": "Thân phận kín",
+  "pitch": 132,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 319.42,
+  "end": 321.42,
+  "text": "不过我问了姜明月",
+  "vi": "Nhưng tớ có hỏi Khương Minh Nguyệt",
+  "pitch": 115,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 321.42,
+  "end": 322.42,
+  "text": "他们这次来",
+  "vi": "Lần này họ đến",
+  "pitch": 119,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 322.42,
+  "end": 324.42,
+  "text": "证审表和材料都是带齐的",
+  "vi": "giấy tờ và tài liệu đều đầy đủ",
+  "pitch": 127,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 324.42,
+  "end": 325.42,
+  "text": "咱们这边盖章",
+  "vi": "bên mình đóng dấu",
+  "pitch": 237,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 325.42,
+  "end": 326.42,
+  "text": "就可以去领结婚证了",
+  "vi": "Đăng ký cưới",
+  "pitch": 136,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 326.42,
+  "end": 327.42,
+  "text": "结了婚",
+  "vi": "Kết hôn rồi",
+  "pitch": 130,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 327.42,
+  "end": 328.42,
+  "text": "就可以去后勤股",
+  "vi": "là đi phòng hậu cần",
+  "pitch": 154,
+  "gender_audio": "",
+  "speaker": ""
+ },
+ {
+  "start": 328.42,
+  "end": 329.42,
+  "text": "申请家属住房",
+  "vi": "xin nhà ở gia đình",
+  "pitch": 125,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 329.42,
+  "end": 331.42,
+  "text": "我觉得是可以先领了结婚证",
+  "vi": "Tớ thấy có thể lấy giấy kết hôn trước",
+  "pitch": 114,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 331.42,
+  "end": 332.42,
+  "text": "让他们安心住下",
+  "vi": "để họ yên tâm ở lại",
+  "pitch": 125,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 332.42,
+  "end": 334.42,
+  "text": "然后慢慢培养感情",
+  "vi": "rồi từ từ bồi dưỡng tình cảm",
+  "pitch": 130,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 334.42,
+  "end": 335.42,
+  "text": "要不两个姑娘",
+  "vi": "Hai cô gái",
+  "pitch": 113,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 335.42,
+  "end": 336.42,
+  "text": "住在招待所十点长了",
+  "vi": "ở nhà khách lâu quá",
+  "pitch": 117,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 336.42,
+  "end": 337.58,
+  "text": "招待所时间长了",
+  "vi": "ở nhà khách lâu quá",
+  "pitch": 120,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 337.58,
+  "end": 338.74,
+  "text": "对他们名声也不好",
+  "vi": "cũng không hay cho danh tiếng của họ",
+  "pitch": 127,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 340.66,
+  "end": 341.66,
+  "text": "先去找老娇",
+  "vi": "Đi tìm Lão Kiều trước",
+  "pitch": 150,
+  "gender_audio": "nam",
+  "speaker": ""
+ },
+ {
+  "start": 341.66,
+  "end": 343.22,
+  "text": "让她快点批了结婚申请表",
+  "vi": "bảo cô ấy duyệt đơn kết hôn nhanh",
+  "pitch": 162,
+  "gender_audio": "",
+  "speaker": ""
+ },
+ {
+  "start": 343.22,
+  "end": 345.26,
+  "text": "睡觉都担心墙皮掉在床上",
+  "vi": "Ngủ cũng sợ tường rơi vụn lên giường",
+  "pitch": 188,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 345.82,
+  "end": 346.62,
+  "text": "要不要找周立娇",
+  "vi": "Tìm Kiều?",
+  "pitch": 225,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 346.62,
+  "end": 347.66,
+  "text": "要点报纸贴上",
+  "vi": "Dán ít giấy báo lên",
+  "pitch": 200,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 348.58,
+  "end": 349.66,
+  "text": "干妈对你真好",
+  "vi": "Mẹ nuôi tốt với cậu thật",
+  "pitch": 340,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 349.66,
+  "end": 351.1,
+  "text": "给你准备这么大一个箱子",
+  "vi": "Chuẩn bị cho cậu cái rương to thế này",
+  "pitch": 239,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 351.1,
+  "end": 352.3,
+  "text": "还装了这么多衣服呢",
+  "vi": "Còn nhét nhiều quần áo thế nữa",
+  "pitch": 271,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 352.94,
+  "end": 353.66,
+  "text": "真的吗",
+  "vi": "Thật à",
+  "pitch": 219,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 353.66,
+  "end": 354.34,
+  "text": "对啊",
+  "vi": "Ừ",
+  "pitch": 352,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 354.34,
+  "end": 355.26,
+  "text": "你看我带的箱子",
+  "vi": "Rương này nè",
+  "pitch": 308,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 355.26,
+  "end": 356.86,
+  "text": "还留你的三分之一大",
+  "vi": "Còn to hơn rương của cậu một phần ba",
+  "pitch": 302,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 356.86,
+  "end": 358.26,
+  "text": "衣服也就带了几套",
+  "vi": "Quần áo tớ chỉ mang vài bộ",
+  "pitch": 246,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 365.7,
+  "end": 367.5,
+  "text": "我妈给我准备了一箱子衣服",
+  "vi": "Mẹ tớ chuẩn bị cho một rương quần áo",
+  "pitch": 235,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 367.98,
+  "end": 369.26,
+  "text": "却把家里的钱和凉票",
+  "vi": "Đem tiền và phiếu",
+  "pitch": 208,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 369.26,
+  "end": 369.94,
+  "text": "都给了你",
+  "vi": "đều cho cậu",
+  "pitch": 205,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 370.38,
+  "end": 371.46,
+  "text": "你真当我不知道",
+  "vi": "Cậu tưởng tớ không biết à",
+  "pitch": 204,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 371.74,
+  "end": 373.96,
+  "text": "她不给你的",
+  "vi": "Bà ấy không cho cậu đâu",
+  "pitch": 381,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 377.82,
+  "end": 378.7,
+  "text": "我说过",
+  "vi": "Tớ đã nói rồi",
+  "pitch": 333,
+  "gender_audio": "nữ",
+  "speaker": ""
+ },
+ {
+  "start": 378.7,
+  "end": 380.3,
+  "text": "让你少招惹我 你骗不听",
+  "vi": "Bảo cậu đừng chọc tớ, cậu không nghe",
+  "pitch": 262,
+  "gender_audio": "nữ",
+  "speaker": ""
+ }
+]

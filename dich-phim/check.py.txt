@@ -1,0 +1,15 @@
+import importlib, subprocess
+for m in ["numpy","ctranslate2","tokenizers","onnxruntime","huggingface_hub",
+          "av","pandas","pyarrow","pydantic_core","anthropic","aiohttp",
+          "edge_tts","streamlit"]:
+    try:
+        importlib.import_module(m)
+        print("OK  ", m)
+    except Exception as e:
+        print("LOI ", m, "-", str(e)[:70])
+for exe in ["ffmpeg", "ffprobe"]:
+    try:
+        subprocess.run([exe, "-version"], capture_output=True, check=True)
+        print("OK  ", exe)
+    except Exception as e:
+        print("LOI ", exe, "-", str(e)[:70])

@@ -1,0 +1,9 @@
+streamlit>=1.35
+faster-whisper>=1.0.3
+anthropic>=0.40
+requests>=2.31
+edge-tts>=6.1.12
+python-dotenv>=1.0
+numpy
+pandas
+# Tuy chon (tach giong khoi nhac nen), cai sau neu can: pip install demucs

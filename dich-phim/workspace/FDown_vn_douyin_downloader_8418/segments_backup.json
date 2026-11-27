@@ -1,0 +1,1418 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.8,
+  "text": "真妍 你嫁给周立销后",
+  "vi": "Chân Nghiên, sau khi gả cho Chu Lập Tiêu,"
+ },
+ {
+  "start": 1.8,
+  "end": 3.48,
+  "text": "一定要改改你娇小姐的脾气",
+  "vi": "con nhất định phải bỏ tính tiểu thư đi."
+ },
+ {
+  "start": 3.48,
+  "end": 4.72,
+  "text": "不是你嫁给周立销",
+  "vi": "Không phải con gả cho Chu Lập Tiêu."
+ },
+ {
+  "start": 4.72,
+  "end": 5.84,
+  "text": "我嫁给周金川吗",
+  "vi": "Con gả cho Chu Kim Xuyên sao?"
+ },
+ {
+  "start": 6.2,
+  "end": 7.12,
+  "text": "你记错了",
+  "vi": "Mẹ nhớ nhầm rồi."
+ },
+ {
+  "start": 7.12,
+  "end": 8.4,
+  "text": "干妈就怕你记错了",
+  "vi": "Mẹ nuôi chỉ sợ con nhớ nhầm,"
+ },
+ {
+  "start": 8.4,
+  "end": 9.88,
+  "text": "特意写了一封信 你看",
+  "vi": "nên đặc biệt viết thư, con xem."
+ },
+ {
+  "start": 10.8,
+  "end": 12.12,
+  "text": "果然和梦里一样",
+  "vi": "Quả nhiên giống hệt trong mơ."
+ },
+ {
+  "start": 12.12,
+  "end": 14.28,
+  "text": "我真的成了那本书的炮灰女配",
+  "vi": "Mình thật sự thành nữ phụ pháo hôi trong cuốn sách đó."
+ },
+ {
+  "start": 14.28,
+  "end": 15.8,
+  "text": "明明我选的周金川",
+  "vi": "Rõ ràng người con chọn là Chu Kim Xuyên,"
+ },
+ {
+  "start": 15.8,
+  "end": 17.0,
+  "text": "可江明月一句话",
+  "vi": "vậy mà Giang Minh Nguyệt nói một câu,"
+ },
+ {
+  "start": 17.0,
+  "end": 18.24,
+  "text": "爸妈就偷偷换掉",
+  "vi": "ba mẹ liền lén đổi người."
+ },
+ {
+  "start": 18.24,
+  "end": 19.6,
+  "text": "因为在那本书里",
+  "vi": "Bởi vì trong cuốn sách ấy,"
+ },
+ {
+  "start": 19.6,
+  "end": 21.28,
+  "text": "江明月才是女主",
+  "vi": "Giang Minh Nguyệt mới là nữ chính,"
+ },
+ {
+  "start": 21.28,
+  "end": 22.76,
+  "text": "人人都喜欢她",
+  "vi": "ai cũng yêu quý cô ta,"
+ },
+ {
+  "start": 22.76,
+  "end": 23.84,
+  "text": "包括我的丈夫",
+  "vi": "kể cả chồng tôi."
+ },
+ {
+  "start": 24.52,
+  "end": 25.88,
+  "text": "甚至连星昏夜",
+  "vi": "Thậm chí cả đêm tân hôn,"
+ },
+ {
+  "start": 25.88,
+  "end": 27.36,
+  "text": "他都丢下我独守空房",
+  "vi": "anh ta cũng bỏ mặc tôi nằm phòng không một mình."
+ },
+ {
+  "start": 27.36,
+  "end": 29.6,
+  "text": "更让我万缘万晦的是地震那天",
+  "vi": "Càng khiến tôi nguội lạnh là ngày xảy ra động đất,"
+ },
+ {
+  "start": 29.6,
+  "end": 30.76,
+  "text": "我被恒梁压住",
+  "vi": "tôi bị xà nhà đè lên,"
+ },
+ {
+  "start": 30.76,
+  "end": 31.96,
+  "text": "浑身都是血",
+  "vi": "người đầy máu."
+ },
+ {
+  "start": 32.64,
+  "end": 34.2,
+  "text": "可我的丈夫冲进来时",
+  "vi": "Vậy mà khi chồng tôi xông vào,"
+ },
+ {
+  "start": 34.2,
+  "end": 35.32,
+  "text": "只看了我一眼",
+  "vi": "anh ta chỉ liếc tôi một cái,"
+ },
+ {
+  "start": 35.32,
+  "end": 37.36,
+  "text": "就从我身旁跑过去救江茗月",
+  "vi": "rồi chạy lướt qua tôi để cứu Giang Minh Nguyệt."
+ },
+ {
+  "start": 37.64,
+  "end": 39.08,
+  "text": "我不想当炮灰",
+  "vi": "Tôi không muốn làm pháo hôi."
+ },
+ {
+  "start": 39.08,
+  "end": 40.16,
+  "text": "也不想死",
+  "vi": "Cũng không muốn chết."
+ },
+ {
+  "start": 40.16,
+  "end": 40.88,
+  "text": "甄言",
+  "vi": "Chân Ngôn."
+ },
+ {
+  "start": 40.88,
+  "end": 42.12,
+  "text": "你是不是心情不好",
+  "vi": "Cậu tâm trạng không tốt à?"
+ },
+ {
+  "start": 42.12,
+  "end": 43.44,
+  "text": "要不要看干妈写的信",
+  "vi": "Có muốn xem thư mẹ nuôi viết không?"
+ },
+ {
+  "start": 43.68,
+  "end": 44.6,
+  "text": "你再叨叨",
+  "vi": "Cậu còn lải nhải nữa,"
+ },
+ {
+  "start": 44.6,
+  "end": 45.64,
+  "text": "我把你推杀堆里",
+  "vi": "tớ đẩy cậu vào đống xác chết,"
+ },
+ {
+  "start": 45.64,
+  "end": 46.6,
+  "text": "晒成干湿",
+  "vi": "phơi thành xác khô."
+ },
+ {
+  "start": 49.31,
+  "end": 50.51,
+  "text": "也不知道他们长什么样",
+  "vi": "Cũng không biết họ trông thế nào."
+ },
+ {
+  "start": 50.51,
+  "end": 51.67,
+  "text": "要是太丑了怎么办",
+  "vi": "Nếu xấu quá thì sao?"
+ },
+ {
+  "start": 52.11,
+  "end": 52.99,
+  "text": "你这么激动",
+  "vi": "Cậu kích động vậy,"
+ },
+ {
+  "start": 52.99,
+  "end": 53.99,
+  "text": "我还以为你早知道",
+  "vi": "tớ còn tưởng cậu biết từ lâu."
+ },
+ {
+  "start": 53.99,
+  "end": 55.15,
+  "text": "他们长什么样了",
+  "vi": "Họ trông thế nào ấy."
+ },
+ {
+  "start": 55.95,
+  "end": 56.99,
+  "text": "我哪知道啊",
+  "vi": "Tớ biết đâu được."
+ },
+ {
+  "start": 56.99,
+  "end": 58.03,
+  "text": "不过不管长什么样",
+  "vi": "Nhưng dù trông thế nào,"
+ },
+ {
+  "start": 58.03,
+  "end": 59.27,
+  "text": "他们都是最伟大的人",
+  "vi": "họ đều là những người vĩ đại nhất."
+ },
+ {
+  "start": 60.67,
+  "end": 61.59,
+  "text": "不管嫁给谁",
+  "vi": "Dù gả cho ai,"
+ },
+ {
+  "start": 61.59,
+  "end": 62.91,
+  "text": "都逃不過書中的命運",
+  "vi": "cũng không thoát khỏi số phận trong sách."
+ },
+ {
+  "start": 62.91,
+  "end": 64.23,
+  "text": "最後都會喜歡姜明月",
+  "vi": "Cuối cùng đều sẽ thích Giang Minh Nguyệt."
+ },
+ {
+  "start": 64.23,
+  "end": 65.43,
+  "text": "也沒什麼好期待的",
+  "vi": "Cũng chẳng có gì để mong đợi."
+ },
+ {
+  "start": 65.79,
+  "end": 66.47,
+  "text": "你們好",
+  "vi": "Chào mọi người."
+ },
+ {
+  "start": 66.47,
+  "end": 67.35,
+  "text": "我叫姜明月",
+  "vi": "Tôi tên Giang Minh Nguyệt,"
+ },
+ {
+  "start": 67.35,
+  "end": 68.51,
+  "text": "是來找周金川的",
+  "vi": "đến tìm Chu Kim Xuyên."
+ },
+ {
+  "start": 68.83,
+  "end": 69.39,
+  "text": "您好",
+  "vi": "Chào cô."
+ },
+ {
+  "start": 69.39,
+  "end": 70.23,
+  "text": "我是周金川",
+  "vi": "Tôi là Chu Kim Xuyên."
+ },
+ {
+  "start": 70.23,
+  "end": 71.15,
+  "text": "一路上辛苦了",
+  "vi": "Đường xa vất vả rồi."
+ },
+ {
+  "start": 74.74,
+  "end": 75.58,
+  "text": "真是",
+  "vi": "Thật là..."
+ },
+ {
+  "start": 75.58,
+  "end": 76.74,
+  "text": "沒看上我呀",
+  "vi": "Không coi trọng tôi rồi."
+ },
+ {
+  "start": 76.9,
+  "end": 77.78,
+  "text": "我叫周金川",
+  "vi": "Tôi tên Chu Kim Xuyên,"
+ },
+ {
+  "start": 77.78,
+  "end": 79.14,
+  "text": "是三一九團的副整委",
+  "vi": "phó chính ủy Trung đoàn 319."
+ },
+ {
+  "start": 79.14,
+  "end": 80.42,
+  "text": "這位是咱們特戰營營長",
+  "vi": "Đây là doanh trưởng Doanh Đặc chiến của ta,"
+ },
+ {
+  "start": 80.42,
+  "end": 81.06,
+  "text": "周立宵",
+  "vi": "Chu Lập Tiêu."
+ },
+ {
+  "start": 81.06,
+  "end": 81.74,
+  "text": "你們好",
+  "vi": "Chào các đồng chí."
+ },
+ {
+  "start": 81.74,
+  "end": 83.14,
+  "text": "這是我妹妹姜真一",
+  "vi": "Đây là em gái tôi, Giang Chân Nhất."
+ },
+ {
+  "start": 83.14,
+  "end": 85.26,
+  "text": "不停怨沒謊謊地寫在臉上啊",
+  "vi": "Không vui mà viết rõ hết lên mặt rồi."
+ },
+ {
+  "start": 85.26,
+  "end": 86.3,
+  "text": "那我們先去招待所",
+  "vi": "Vậy chúng ta đến nhà khách trước."
+ },
+ {
+  "start": 86.3,
+  "end": 86.86,
+  "text": "周營長",
+  "vi": "Doanh trưởng Chu,"
+ },
+ {
+  "start": 86.86,
+  "end": 88.22,
+  "text": "你幫小疆同志把行李拿一下",
+  "vi": "anh giúp đồng chí Tiểu Giang xách hành lý nhé."
+ },
+ {
+  "start": 88.22,
+  "end": 88.74,
+  "text": "嗯",
+  "vi": "Ừ."
+ },
+ {
+  "start": 88.74,
+  "end": 91.3,
+  "text": "人討厭嗎",
+  "vi": "Anh ta đáng ghét vậy sao?"
+ },
+ {
+  "start": 91.3,
+  "end": 92.22,
+  "text": "你還愣著幹嗎",
+  "vi": "Còn đứng ngây ra đó làm gì?"
+ },
+ {
+  "start": 92.22,
+  "end": 93.46,
+  "text": "趕緊跟上周冰長啊",
+  "vi": "Mau theo kịp doanh trưởng Chu đi."
+ },
+ {
+  "start": 93.94,
+  "end": 95.38,
+  "text": "别逼我在外面删你啊",
+  "vi": "Đừng ép tôi ra tay ở ngoài này."
+ },
+ {
+  "start": 96.82,
+  "end": 98.14,
+  "text": "我没他从小交气",
+  "vi": "Em tôi từ nhỏ đã được chiều quen,"
+ },
+ {
+  "start": 98.14,
+  "end": 99.26,
+  "text": "坐了这么多天车",
+  "vi": "ngồi xe suốt bao ngày,"
+ },
+ {
+  "start": 99.26,
+  "end": 100.02,
+  "text": "脾气有些大",
+  "vi": "tính khí hơi nóng."
+ },
+ {
+  "start": 100.02,
+  "end": 100.86,
+  "text": "过会儿就好了",
+  "vi": "Lát nữa là ổn thôi."
+ },
+ {
+  "start": 101.06,
+  "end": 101.62,
+  "text": "走吧",
+  "vi": "Đi thôi."
+ },
+ {
+  "start": 102.98,
+  "end": 104.5,
+  "text": "我以后叫你周大哥吧",
+  "vi": "Sau này em gọi anh là anh Chu nhé."
+ },
+ {
+  "start": 104.5,
+  "end": 105.54,
+  "text": "你们这里条件",
+  "vi": "Điều kiện ở đây của các anh"
+ },
+ {
+  "start": 105.54,
+  "end": 106.78,
+  "text": "比我想的还要艰苦",
+  "vi": "còn gian khổ hơn em tưởng."
+ },
+ {
+  "start": 106.78,
+  "end": 108.1,
+  "text": "我果然没有选错",
+  "vi": "Quả nhiên mình không chọn sai."
+ },
+ {
+  "start": 108.1,
+  "end": 110.1,
+  "text": "周金川官职高又温柔",
+  "vi": "Chu Kim Xuyên chức cao lại dịu dàng,"
+ },
+ {
+  "start": 110.1,
+  "end": 111.7,
+  "text": "比姜真逆那个强多了",
+  "vi": "hơn hẳn người của Khương Chân Ni."
+ },
+ {
+  "start": 111.7,
+  "end": 113.14,
+  "text": "梦里的男主姓周",
+  "vi": "Nam chính trong mộng họ Chu,"
+ },
+ {
+  "start": 113.14,
+  "end": 114.58,
+  "text": "出身京市大院",
+  "vi": "xuất thân khu đại viện Kinh Thị,"
+ },
+ {
+  "start": 114.58,
+  "end": 116.26,
+  "text": "后来靠军工成了上将",
+  "vi": "sau nhờ quân công mà lên thượng tướng."
+ },
+ {
+  "start": 116.7,
+  "end": 117.7,
+  "text": "整个西北",
+  "vi": "Cả vùng Tây Bắc này,"
+ },
+ {
+  "start": 117.7,
+  "end": 119.26,
+  "text": "复合条件的就他们两个",
+  "vi": "đủ điều kiện chỉ có hai người họ."
+ },
+ {
+  "start": 119.54,
+  "end": 121.58,
+  "text": "周金川一看就是那个大院子弟",
+  "vi": "Chu Kim Xuyên nhìn là biết con em đại viện."
+ },
+ {
+  "start": 121.58,
+  "end": 122.58,
+  "text": "我绝不会选错",
+  "vi": "Mình tuyệt đối không chọn sai."
+ },
+ {
+  "start": 122.58,
+  "end": 124.98,
+  "text": "姜真妮 你就守着你这个穷酸男人",
+  "vi": "Khương Chân Ni, cứ ôm lấy gã nghèo hèn của cô đi."
+ },
+ {
+  "start": 124.98,
+  "end": 126.42,
+  "text": "看着我以后嫁入高门",
+  "vi": "Nhìn tôi sau này gả vào nhà quyền quý."
+ },
+ {
+  "start": 126.42,
+  "end": 127.9,
+  "text": "待在烂泥里仰望我吧",
+  "vi": "Cứ ở trong bùn mà ngước nhìn tôi đi."
+ },
+ {
+  "start": 127.9,
+  "end": 129.18,
+  "text": "因为我们没有结婚证",
+  "vi": "Vì các bạn chưa có giấy đăng ký kết hôn,"
+ },
+ {
+  "start": 129.18,
+  "end": 130.78,
+  "text": "所以还不能去后庆谷药房子",
+  "vi": "nên chưa thể vào khu tập thể được."
+ },
+ {
+  "start": 130.78,
+  "end": 132.38,
+  "text": "你们暂时只能住在招待所里",
+  "vi": "Tạm thời chỉ có thể ở nhà khách thôi."
+ },
+ {
+  "start": 132.38,
+  "end": 133.7,
+  "text": "好 听你们的安排",
+  "vi": "Được, nghe theo sắp xếp của các anh."
+ },
+ {
+  "start": 133.7,
+  "end": 134.94,
+  "text": "其实长得也不难看",
+  "vi": "Thực ra trông cũng không xấu,"
+ },
+ {
+  "start": 134.94,
+  "end": 136.34,
+  "text": "线条还挺硬朗",
+  "vi": "đường nét còn khá cứng cáp."
+ },
+ {
+  "start": 136.34,
+  "end": 138.34,
+  "text": "只可惜周金川眼光不行",
+  "vi": "Tiếc là Chu Kim Xuyên mắt nhìn kém,"
+ },
+ {
+  "start": 138.34,
+  "end": 140.34,
+  "text": "会喜欢姜明月那种装祸",
+  "vi": "lại thích kiểu giả tạo như Khương Minh Nguyệt."
+ },
+ {
+  "start": 141.5,
+  "end": 143.5,
+  "text": "我们这边招待所条件也很艰苦",
+  "vi": "Nhà khách chỗ chúng tôi cũng rất gian khổ,"
+ },
+ {
+  "start": 143.5,
+  "end": 145.5,
+  "text": "都是平房 你们客服一下",
+  "vi": "toàn nhà cấp bốn, mong mọi người chịu khó."
+ },
+ {
+  "start": 145.5,
+  "end": 146.58,
+  "text": "你带小姜姑娘",
+  "vi": "Cậu dẫn cô Khương đây"
+ },
+ {
+  "start": 146.58,
+  "end": 148.18,
+  "text": "去二排右边那个房间",
+  "vi": "tới căn phòng bên phải dãy hai."
+ },
+ {
+  "start": 149.46,
+  "end": 151.5,
+  "text": "反正这些男人都喜欢姜明月",
+  "vi": "Dù sao đàn ông ở đây cũng thích Khương Minh Nguyệt."
+ },
+ {
+  "start": 151.5,
+  "end": 153.22,
+  "text": "我也没必要给她好脸色",
+  "vi": "Tôi cần gì phải tỏ vẻ dễ chịu với cô ta."
+ },
+ {
+  "start": 153.22,
+  "end": 154.46,
+  "text": "最好嫌弃我",
+  "vi": "Tốt nhất là cô ta chê tôi,"
+ },
+ {
+  "start": 154.46,
+  "end": 156.02,
+  "text": "赶紧开证明让我走",
+  "vi": "nhanh nhanh cấp giấy cho tôi đi."
+ },
+ {
+  "start": 156.02,
+  "end": 156.82,
+  "text": "这么脏的箱子",
+  "vi": "Cái vali bẩn thế này,"
+ },
+ {
+  "start": 156.82,
+  "end": 158.18,
+  "text": "怎么能往床上放",
+  "vi": "sao lại đặt lên giường được?"
+ },
+ {
+  "start": 158.18,
+  "end": 158.9,
+  "text": "不行",
+  "vi": "Không được."
+ },
+ {
+  "start": 158.9,
+  "end": 159.58,
+  "text": "不能放地上",
+  "vi": "Cũng không được để dưới đất,"
+ },
+ {
+  "start": 159.58,
+  "end": 161.1,
+  "text": "会把我箱子弄脏的",
+  "vi": "sẽ làm bẩn vali của tôi."
+ },
+ {
+  "start": 161.1,
+  "end": 165.13,
+  "text": "放椅子上",
+  "vi": "Để lên ghế đi."
+ },
+ {
+  "start": 165.13,
+  "end": 169.96,
+  "text": "你身上都是土",
+  "vi": "Người cô toàn bụi đất,"
+ },
+ {
+  "start": 169.96,
+  "end": 171.48,
+  "text": "不能坐在床上",
+  "vi": "không được ngồi lên giường."
+ },
+ {
+  "start": 171.48,
+  "end": 172.68,
+  "text": "小姑奶奶",
+  "vi": "Bà cô ơi,"
+ },
+ {
+  "start": 172.68,
+  "end": 174.0,
+  "text": "房间里就一把椅子",
+  "vi": "trong phòng chỉ có một cái ghế,"
+ },
+ {
+  "start": 174.0,
+  "end": 174.76,
+  "text": "放了行李箱",
+  "vi": "để vali lên rồi,"
+ },
+ {
+  "start": 174.76,
+  "end": 175.6,
+  "text": "你让我坐那儿",
+  "vi": "cô bắt tôi ngồi đâu?"
+ },
+ {
+  "start": 175.6,
+  "end": 177.16,
+  "text": "反正不能坐在床上",
+  "vi": "Dù sao cũng không được ngồi lên giường."
+ },
+ {
+  "start": 178.0,
+  "end": 178.6,
+  "text": "行",
+  "vi": "Được."
+ },
+ {
+  "start": 178.6,
+  "end": 179.52,
+  "text": "你再屋里休息一下",
+  "vi": "Cô nghỉ ngơi trong phòng một lát,"
+ },
+ {
+  "start": 179.52,
+  "end": 180.24,
+  "text": "我出去转转",
+  "vi": "tôi ra ngoài đi dạo."
+ },
+ {
+  "start": 180.24,
+  "end": 181.72,
+  "text": "按钮时候带你去吃饭",
+  "vi": "Lát nữa tôi đưa cô đi ăn cơm."
+ },
+ {
+  "start": 182.72,
+  "end": 183.68,
+  "text": "又怎么了",
+  "vi": "Lại sao nữa?"
+ },
+ {
+  "start": 184.48,
+  "end": 185.68,
+  "text": "我想洗澡",
+  "vi": "Tôi muốn tắm."
+ },
+ {
+  "start": 186.04,
+  "end": 187.0,
+  "text": "现在",
+  "vi": "Bây giờ á?"
+ },
+ {
+  "start": 187.0,
+  "end": 188.0,
+  "text": "对 现在",
+  "vi": "Đúng, bây giờ."
+ },
+ {
+  "start": 189.0,
+  "end": 190.0,
+  "text": "行吧 我带你过去",
+  "vi": "Được rồi, tôi dẫn cô qua đó."
+ },
+ {
+  "start": 190.0,
+  "end": 191.0,
+  "text": "不过你要速度快点",
+  "vi": "Nhưng cô nhanh lên một chút."
+ },
+ {
+  "start": 191.0,
+  "end": 192.0,
+  "text": "为什么",
+  "vi": "Tại sao?"
+ },
+ {
+  "start": 192.0,
+  "end": 193.0,
+  "text": "因为这里只有男早堂",
+  "vi": "Vì ở đây chỉ có nhà tắm nam."
+ },
+ {
+  "start": 193.0,
+  "end": 194.0,
+  "text": "没有你早堂",
+  "vi": "Không có nhà tắm nữ."
+ },
+ {
+  "start": 195.0,
+  "end": 196.0,
+  "text": "总比臭着强",
+  "vi": "Vẫn hơn là cứ hôi hám thế."
+ },
+ {
+  "start": 196.0,
+  "end": 198.0,
+  "text": "让他在门口守着就行",
+  "vi": "Cứ để anh ta canh ở cửa là được."
+ },
+ {
+  "start": 198.0,
+  "end": 203.16,
+  "text": "洗好了",
+  "vi": "Tắm xong rồi."
+ },
+ {
+  "start": 203.16,
+  "end": 204.16,
+  "text": "再赶紧放下东西去吃饭",
+  "vi": "Mau cất đồ rồi đi ăn cơm."
+ },
+ {
+  "start": 205.16,
+  "end": 208.56,
+  "text": "你还去洗澡啦",
+  "vi": "Cô còn đi tắm nữa à?"
+ },
+ {
+  "start": 208.56,
+  "end": 209.56,
+  "text": "你知道不知道",
+  "vi": "Cô có biết không?"
+ },
+ {
+  "start": 209.56,
+  "end": 210.56,
+  "text": "大家都在等你呢",
+  "vi": "Mọi người đều đang đợi cô đấy."
+ },
+ {
+  "start": 211.56,
+  "end": 212.56,
+  "text": "大家",
+  "vi": "Mọi người?"
+ },
+ {
+  "start": 212.56,
+  "end": 213.56,
+  "text": "不就是你和周大哥吗",
+  "vi": "Chẳng phải chỉ có anh với anh Chu thôi sao?"
+ },
+ {
+  "start": 213.56,
+  "end": 215.56,
+  "text": "你们饿了可以先吃呀",
+  "vi": "Hai người đói thì cứ ăn trước đi."
+ },
+ {
+  "start": 215.56,
+  "end": 216.56,
+  "text": "没关系的",
+  "vi": "Không sao đâu."
+ },
+ {
+  "start": 216.56,
+  "end": 217.56,
+  "text": "刚好这会人少",
+  "vi": "Vừa hay lúc này ít người."
+ },
+ {
+  "start": 217.56,
+  "end": 219.56,
+  "text": "你们也不会不自在",
+  "vi": "Hai người cũng đỡ ngại."
+ },
+ {
+  "start": 220.56,
+  "end": 221.56,
+  "text": "先去把饭菜端出来",
+  "vi": "Đi bưng cơm canh ra trước đi."
+ },
+ {
+  "start": 221.56,
+  "end": 222.84,
+  "text": "先去把饭菜端出来",
+  "vi": "Đi bưng cơm canh ra trước đi."
+ },
+ {
+  "start": 225.49,
+  "end": 226.65,
+  "text": "白裙子的是嫂子",
+  "vi": "Người mặc váy trắng là chị dâu."
+ },
+ {
+  "start": 226.65,
+  "end": 227.53,
+  "text": "可真好看啊",
+  "vi": "Đẹp thật đấy."
+ },
+ {
+  "start": 228.05,
+  "end": 229.09,
+  "text": "没事干了是吧",
+  "vi": "Rảnh rỗi quá hả?"
+ },
+ {
+  "start": 229.25,
+  "end": 230.33,
+  "text": "滚去把猪腱刷了",
+  "vi": "Cút đi rửa giò heo đi."
+ },
+ {
+  "start": 230.73,
+  "end": 231.65,
+  "text": "嘴伤麻烦",
+  "vi": "Đúng là lắm chuyện."
+ },
+ {
+  "start": 231.77,
+  "end": 233.05,
+  "text": "心里却没滋滋的",
+  "vi": "Vậy mà trong lòng lại hả hê."
+ },
+ {
+  "start": 235.83,
+  "end": 236.35,
+  "text": "坐吧",
+  "vi": "Ngồi đi."
+ },
+ {
+  "start": 241.73,
+  "end": 242.61,
+  "text": "我妹娇气惯了",
+  "vi": "Em gái tôi quen được nuông chiều rồi."
+ },
+ {
+  "start": 242.61,
+  "end": 243.45,
+  "text": "让你受累了",
+  "vi": "Làm cậu vất vả rồi."
+ },
+ {
+  "start": 244.53,
+  "end": 245.25,
+  "text": "我乐意",
+  "vi": "Tôi tự nguyện."
+ },
+ {
+  "start": 247.79,
+  "end": 248.43,
+  "text": "不喜欢",
+  "vi": "Không thích."
+ },
+ {
+  "start": 248.67,
+  "end": 249.35,
+  "text": "吃不惯吗",
+  "vi": "Ăn không quen à?"
+ },
+ {
+  "start": 249.79,
+  "end": 251.07,
+  "text": "我妹她从小就挑食",
+  "vi": "Em tôi từ nhỏ đã kén ăn."
+ },
+ {
+  "start": 251.07,
+  "end": 251.87,
+  "text": "不吃肥肉",
+  "vi": "Không ăn mỡ."
+ },
+ {
+  "start": 252.03,
+  "end": 256.82,
+  "text": "爸赶紧吃吧",
+  "vi": "Ba mau ăn đi."
+ },
+ {
+  "start": 257.38,
+  "end": 257.9,
+  "text": "谢谢",
+  "vi": "Cảm ơn."
+ },
+ {
+  "start": 259.34,
+  "end": 260.18,
+  "text": "才认识多久",
+  "vi": "Mới quen được bao lâu."
+ },
+ {
+  "start": 260.18,
+  "end": 261.7,
+  "text": "周立销就开始围着他转了",
+  "vi": "Chu Lập Tiêu đã quay quanh anh ta rồi."
+ },
+ {
+  "start": 261.86,
+  "end": 263.5,
+  "text": "所有人都该围着我转才是",
+  "vi": "Mọi người đều phải xoay quanh tôi mới đúng."
+ },
+ {
+  "start": 263.98,
+  "end": 264.5,
+  "text": "吃完饭",
+  "vi": "Ăn cơm xong,"
+ },
+ {
+  "start": 264.5,
+  "end": 265.5,
+  "text": "你们先回招待所",
+  "vi": "mọi người về nhà khách trước,"
+ },
+ {
+  "start": 265.5,
+  "end": 266.5,
+  "text": "等开完会再过来",
+  "vi": "họp xong anh sẽ qua."
+ },
+ {
+  "start": 266.5,
+  "end": 267.5,
+  "text": "带你去附近转转",
+  "vi": "Anh dẫn em đi dạo quanh đây."
+ },
+ {
+  "start": 267.5,
+  "end": 269.5,
+  "text": "没想到周金川这么年轻有为",
+  "vi": "Không ngờ Chu Kim Xuyên trẻ tuổi tài cao thế."
+ },
+ {
+  "start": 269.5,
+  "end": 270.5,
+  "text": "真是太厉害了",
+  "vi": "Giỏi thật đấy."
+ },
+ {
+  "start": 271.5,
+  "end": 272.5,
+  "text": "可怕你得意死了",
+  "vi": "Chỉ sợ anh đắc ý chết mất."
+ },
+ {
+  "start": 272.5,
+  "end": 274.5,
+  "text": "下次给我把嘴巴闭好了",
+  "vi": "Lần sau giữ mồm giữ miệng cho tôi."
+ },
+ {
+  "start": 274.5,
+  "end": 275.5,
+  "text": "再敢说我不爱听的",
+  "vi": "Còn dám nói điều tôi không thích nghe,"
+ },
+ {
+  "start": 275.5,
+  "end": 276.5,
+  "text": "我指定删你",
+  "vi": "tôi nhất định tát anh."
+ },
+ {
+  "start": 277.5,
+  "end": 278.5,
+  "text": "你说你第一次见对象吃饭",
+  "vi": "Anh bảo xem, lần đầu ra mắt đối tượng ăn cơm mà..."
+ },
+ {
+  "start": 278.5,
+  "end": 279.5,
+  "text": "就挑三减四的",
+  "vi": "Cứ soi mói đủ điều."
+ },
+ {
+  "start": 279.5,
+  "end": 281.5,
+  "text": "别人还以为你没家教呢",
+  "vi": "Người ngoài còn tưởng anh không được dạy dỗ."
+ },
+ {
+  "start": 281.5,
+  "end": 282.5,
+  "text": "我妈不是忙着教你吗",
+  "vi": "Mẹ tôi bận dạy anh rồi còn gì?"
+ },
+ {
+  "start": 282.5,
+  "end": 284.5,
+  "text": "所以我没家教不是很正常",
+  "vi": "Nên tôi không có gia giáo cũng bình thường mà."
+ },
+ {
+  "start": 284.5,
+  "end": 285.5,
+  "text": "你",
+  "vi": "Cô..."
+ },
+ {
+  "start": 286.5,
+  "end": 287.5,
+  "text": "江真 你",
+  "vi": "Giang Chân, cô..."
+ },
+ {
+  "start": 287.5,
+  "end": 288.5,
+  "text": "你这样说太没良心了",
+  "vi": "Cô nói vậy vô lương tâm quá."
+ },
+ {
+  "start": 288.5,
+  "end": 289.5,
+  "text": "干妈那么关心你",
+  "vi": "Mẹ nuôi quan tâm cô thế cơ mà."
+ },
+ {
+  "start": 289.5,
+  "end": 290.5,
+  "text": "闭嘴巴",
+  "vi": "Câm miệng."
+ },
+ {
+  "start": 290.5,
+  "end": 291.5,
+  "text": "这么爱演",
+  "vi": "Thích diễn thế,"
+ },
+ {
+  "start": 291.5,
+  "end": 292.5,
+  "text": "怎么不去马戏团",
+  "vi": "sao không đi gánh xiếc đi?"
+ },
+ {
+  "start": 292.5,
+  "end": 296.33,
+  "text": "等你嫁给穷酸男人过苦日子",
+  "vi": "Đợi cô gả cho gã nghèo kiết xác sống khổ sở,"
+ },
+ {
+  "start": 296.33,
+  "end": 297.33,
+  "text": "看你还怎么嚣张",
+  "vi": "xem cô còn ngang ngược được không."
+ },
+ {
+  "start": 297.33,
+  "end": 298.33,
+  "text": "看上那姑娘了",
+  "vi": "Anh ưng cô gái đó rồi à?"
+ },
+ {
+  "start": 298.33,
+  "end": 304.1,
+  "text": "你不是最讨厌娇弟弟的姑娘",
+  "vi": "Chẳng phải anh ghét nhất mấy cô gái như em gái Kiều của lão Kiều sao?"
+ },
+ {
+  "start": 304.1,
+  "end": 305.1,
+  "text": "嫌弃麻烦吗",
+  "vi": "Chê phiền phức mà?"
+ },
+ {
+  "start": 306.1,
+  "end": 307.1,
+  "text": "别人嫁的是麻烦",
+  "vi": "Người khác cưới thì là phiền phức,"
+ },
+ {
+  "start": 307.1,
+  "end": 309.1,
+  "text": "自己嫁的那就不叫麻烦",
+  "vi": "mình cưới thì không gọi là phiền phức."
+ },
+ {
+  "start": 309.1,
+  "end": 310.1,
+  "text": "那一会儿开完会",
+  "vi": "Vậy lát họp xong,"
+ },
+ {
+  "start": 310.1,
+  "end": 312.1,
+  "text": "去找老娇把结婚申请批了",
+  "vi": "đi tìm lão Kiều duyệt đơn xin kết hôn nhé."
+ },
+ {
+  "start": 312.1,
+  "end": 313.1,
+  "text": "恐怕不行",
+  "vi": "E là không được."
+ },
+ {
+  "start": 313.1,
+  "end": 314.1,
+  "text": "人家没看上我",
+  "vi": "Người ta không để mắt đến tôi."
+ },
+ {
+  "start": 314.1,
+  "end": 316.1,
+  "text": "谁敢看不上京市大院出来",
+  "vi": "Ai dám chê người từ đại viện Kinh Thị ra chứ?"
+ },
+ {
+  "start": 316.1,
+  "end": 317.1,
+  "text": "别乱说",
+  "vi": "Đừng nói bậy."
+ },
+ {
+  "start": 317.1,
+  "end": 318.1,
+  "text": "放心吧",
+  "vi": "Yên tâm đi."
+ },
+ {
+  "start": 318.1,
+  "end": 319.1,
+  "text": "你的身份肯定给你保密",
+  "vi": "Thân phận của cậu chắc chắn sẽ được giữ bí mật."
+ },
+ {
+  "start": 319.1,
+  "end": 321.1,
+  "text": "不过我问了姜明月",
+  "vi": "Nhưng tôi đã hỏi Khương Minh Nguyệt rồi."
+ },
+ {
+  "start": 321.1,
+  "end": 322.1,
+  "text": "她们这次来",
+  "vi": "Lần này các cô ấy tới,"
+ },
+ {
+  "start": 322.1,
+  "end": 324.1,
+  "text": "证审表和材料都是带齐的",
+  "vi": "giấy chứng nhận và hồ sơ đều mang đủ."
+ },
+ {
+  "start": 324.1,
+  "end": 325.1,
+  "text": "咱们这边盖章",
+  "vi": "Bên mình đóng dấu xong,"
+ },
+ {
+  "start": 325.1,
+  "end": 326.1,
+  "text": "就可以去领结婚证了",
+  "vi": "là có thể đi lấy giấy đăng ký kết hôn."
+ },
+ {
+  "start": 326.1,
+  "end": 327.1,
+  "text": "结了婚",
+  "vi": "Kết hôn xong,"
+ },
+ {
+  "start": 327.1,
+  "end": 328.1,
+  "text": "就可以去后勤股",
+  "vi": "có thể đến bộ phận hậu cần"
+ },
+ {
+  "start": 328.1,
+  "end": 329.1,
+  "text": "申请家属租房",
+  "vi": "xin thuê nhà cho gia đình quân nhân."
+ },
+ {
+  "start": 329.1,
+  "end": 330.26,
+  "text": "申请家属住房",
+  "vi": "xin nhà ở cho gia đình quân nhân."
+ },
+ {
+  "start": 330.62,
+  "end": 332.54,
+  "text": "我觉得是可以先领了结婚证",
+  "vi": "Tôi thấy nên đăng ký kết hôn trước,"
+ },
+ {
+  "start": 332.66,
+  "end": 333.78,
+  "text": "让他们安心住下",
+  "vi": "để họ yên tâm ở lại."
+ },
+ {
+  "start": 333.78,
+  "end": 335.1,
+  "text": "然后慢慢培养感情",
+  "vi": "Rồi từ từ vun đắp tình cảm."
+ },
+ {
+  "start": 335.38,
+  "end": 336.14,
+  "text": "要不两个姑娘",
+  "vi": "Hai cô gái mà"
+ },
+ {
+  "start": 336.14,
+  "end": 337.58,
+  "text": "住在招待所时间长了",
+  "vi": "ở nhà khách lâu quá"
+ },
+ {
+  "start": 337.58,
+  "end": 338.74,
+  "text": "对她们名声也不好",
+  "vi": "thì danh tiếng cũng không tốt."
+ },
+ {
+  "start": 340.62,
+  "end": 341.62,
+  "text": "先去找老娇",
+  "vi": "Đi tìm Lão Kiều trước,"
+ },
+ {
+  "start": 341.74,
+  "end": 343.3,
+  "text": "让她快点披了结婚申请表",
+  "vi": "bảo cô ấy mau duyệt đơn xin kết hôn."
+ },
+ {
+  "start": 343.3,
+  "end": 345.26,
+  "text": "睡觉都担心墙皮掉在床上",
+  "vi": "Ngủ mà cũng lo vữa tường rơi xuống giường."
+ },
+ {
+  "start": 345.78,
+  "end": 346.58,
+  "text": "要不要找周立霄",
+  "vi": "Có cần tìm Chu Lập Tiêu không?"
+ },
+ {
+  "start": 346.58,
+  "end": 347.62,
+  "text": "要点报纸贴上",
+  "vi": "Cần ít báo dán lên."
+ },
+ {
+  "start": 348.54,
+  "end": 349.62,
+  "text": "干妈对你真好",
+  "vi": "Mẹ nuôi tốt với cậu thật."
+ },
+ {
+  "start": 349.62,
+  "end": 351.06,
+  "text": "给你准备这么大一个箱子",
+  "vi": "Chuẩn bị cho cậu cái rương to thế này,"
+ },
+ {
+  "start": 351.06,
+  "end": 352.3,
+  "text": "还装了这么多衣服呢",
+  "vi": "còn đựng nhiều quần áo thế nữa."
+ },
+ {
+  "start": 352.94,
+  "end": 353.66,
+  "text": "真的吗",
+  "vi": "Thật không?"
+ },
+ {
+  "start": 353.66,
+  "end": 354.3,
+  "text": "对啊",
+  "vi": "Đúng thế."
+ },
+ {
+  "start": 354.3,
+  "end": 355.26,
+  "text": "你看我带的箱子",
+  "vi": "Cậu nhìn rương tôi mang đi."
+ },
+ {
+  "start": 355.26,
+  "end": 356.7,
+  "text": "还留你的三分之一大",
+  "vi": "Chỉ to bằng một phần ba của cậu."
+ },
+ {
+  "start": 356.82,
+  "end": 358.22,
+  "text": "衣服也就带了几套",
+  "vi": "Quần áo cũng chỉ mang vài bộ."
+ },
+ {
+  "start": 365.66,
+  "end": 367.5,
+  "text": "我妈给我准备了一箱子衣服",
+  "vi": "Mẹ tôi chuẩn bị cho tôi cả một rương quần áo,"
+ },
+ {
+  "start": 367.62,
+  "end": 369.62,
+  "text": "却把家里的钱和凉票都给了你",
+  "vi": "vậy mà tiền với tem phiếu lương thực trong nhà lại đưa hết cho cậu."
+ },
+ {
+  "start": 369.62,
+  "end": 371.62,
+  "text": "你真当我不知道",
+  "vi": "Cậu tưởng tôi không biết thật sao?"
+ },
+ {
+  "start": 371.62,
+  "end": 373.96,
+  "text": "他不给你的",
+  "vi": "Là người ta không cho cậu."
+ },
+ {
+  "start": 373.96,
+  "end": 378.38,
+  "text": "我说过",
+  "vi": "Tôi đã nói rồi,"
+ },
+ {
+  "start": 378.38,
+  "end": 379.38,
+  "text": "让你少招惹我",
+  "vi": "bảo cậu bớt chọc vào tôi."
+ },
+ {
+  "start": 379.38,
+  "end": 380.38,
+  "text": "你骗不听",
+  "vi": "Cậu cứ không chịu nghe."
+ }
+]
